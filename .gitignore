@@ -1,0 +1,49 @@
+# Environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.swarm/
+.claude-flow/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Smoke outputs (never commit — always stamped "SMOKE - NOT RESULTS")
+results_smoke/
+
+# Heavy local caches, model weights, activation shards
+activations_cache/
+data_cache/
+hf_cache/
+models_cache/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.gguf
+
+# API judge caches & logs (SQLite / private transcripts)
+*.sqlite
+*.sqlite3
+*.db
+judge_logs/
+
+# Incoming Stage A/B raw bundles (keep curated results/ JSON/CSV/PNG only)
+results/stageA_incoming/
+results/stageB_incoming/
+*.tar.gz
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

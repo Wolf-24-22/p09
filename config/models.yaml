@@ -1,0 +1,78 @@
+# Verified open-weight models (checked against Hugging Face API: gated=False).
+# Note: tiny uses a randomly initialized GPT2 config with zero downloads for CPU tests.
+
+models:
+  tiny:
+    model_id: tiny_random
+    family: gpt2_tiny
+    num_layers: 4
+    hidden_size: 32
+    vocab_size: 128
+    n_positions: 256
+    n_head: 4
+    dtype: float32
+    load_in_4bit: false
+    use_chat_template: false
+    layers_spec: every_4th_plus_last
+    expected_layers: [0, 3]
+    gated: false
+    notes: "Offline randomly initialized CPU model with deterministic 128-token TinyTokenizer."
+
+  qwen25_3b:
+    model_id: Qwen/Qwen2.5-3B-Instruct
+    family: qwen2
+    num_layers: 36
+    hidden_size: 2048
+    dtype: float16
+    load_in_4bit: false
+    use_chat_template: true
+    layers_spec: every_4th_plus_last
+    expected_layers: [0, 4, 8, 12, 16, 20, 24, 28, 32, 35]
+    gated: false
+    notes: "Primary 3B instruct model for Stage A/B on free T4 GPU."
+
+  falcon3_3b:
+    model_id: tiiuae/Falcon3-3B-Instruct
+    family: llama_falcon3
+    num_layers: 22
+    hidden_size: 3072
+    dtype: float16
+    load_in_4bit: false
+    use_chat_template: true
+    layers_spec: every_4th_plus_last
+    expected_layers: [0, 4, 8, 12, 16, 20, 21]
+    gated: false
+    notes: "Cross-family 3B instruct model for D2 cross-model comparison."
+
+  qwen25_7b_4bit:
+    model_id: Qwen/Qwen2.5-7B-Instruct
+    family: qwen2
+    num_layers: 28
+    hidden_size: 3584
+    dtype: float16
+    load_in_4bit: true
+    use_chat_template: true
+    layers_spec: every_4th_plus_last
+    expected_layers: [0, 4, 8, 12, 16, 20, 24, 27]
+    gated: false
+    notes: "Optional larger model in 4-bit NF4 via bitsandbytes for T4 scaling comparison."
+
+  smollm2_1_7b:
+    model_id: HuggingFaceTB/SmolLM2-1.7B-Instruct
+    family: llama_smollm2
+    num_layers: 24
+    hidden_size: 2048
+    dtype: float16
+    load_in_4bit: false
+    use_chat_template: true
+    layers_spec: every_4th_plus_last
+    expected_layers: [0, 4, 8, 12, 16, 20, 23]
+    gated: false
+    notes: "Optional lightweight 1.7B model (Apache-2.0) useful for local CPU/demo runs."
+
+auxiliary_models:
+  nli_deberta_small:
+    model_id: cross-encoder/nli-deberta-v3-small
+    gated: false
+    entailment_label_name: entailment
+    notes: "Read entailment index dynamically from config.id2label (verified {0: contradiction, 1: entailment, 2: neutral})."

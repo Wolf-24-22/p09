@@ -1,0 +1,2 @@
+# Optional GPU-only dependencies for Colab/Kaggle T4 (4-bit quantization via bitsandbytes)
+bitsandbytes>=0.43.1

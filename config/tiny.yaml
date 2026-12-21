@@ -1,0 +1,43 @@
+# CPU smoke-test configuration (offline, zero downloads, stamped SMOKE - NOT RESULTS).
+run_name: tiny_smoke
+is_smoke: true
+allow_dirty_git: true
+output_dir: results_smoke
+cache_dir: results_smoke/activations_cache
+datasets_mode: tiny_synthetic
+n_per_dataset: 40
+max_new_tokens: 12
+layers_spec: every_4th_plus_last
+shard_size: 32
+primary_model: tiny
+cross_models: []
+seeds: [42, 43, 44]
+split:
+  train_frac: 0.60
+  dev_frac: 0.20
+  test_frac: 0.20
+  seed: 42
+  dedup_jaccard_threshold: 0.85
+semantic_entropy:
+  k_samples: 4
+  max_subset_per_dataset: 10
+  cluster_method: lexical
+  temperature: 0.7
+  top_p: 0.9
+probes:
+  c_grid: [0.1, 1.0, 10.0]
+  feature_modes:
+    - pre_gen
+    - token_raw
+    - token_causal_mean
+    - token_delta_pregen
+    - post_hoc_mean
+    - post_hoc_last
+  calibration: platt
+  mlp_hidden_dim: 16
+  mlp_max_epochs: 15
+eval:
+  target_fpr: 0.05
+  bootstrap_resamples: 100
+  noise_rates: [0.0, 0.1, 0.2, 0.3]
+  h5_shuffled_auroc_limit: 0.60

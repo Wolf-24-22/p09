@@ -1,0 +1,38 @@
+# Verified open QA datasets (checked against Hugging Face API: gated=False).
+
+datasets:
+  triviaqa:
+    hf_id: mandarjoshi/trivia_qa
+    hf_config: rc.nocontext
+    splits:
+      - validation
+      - train
+    max_per_dataset: 1200
+    notes: "Do NOT use HF test split (empty answers). Use entity_pages.title for grouping when available, else normalized question heuristics."
+
+  popqa:
+    hf_id: akariasai/PopQA
+    hf_config: default
+    splits:
+      - test
+    max_per_dataset: 1200
+    notes: "Single HF split named test (re-split locally by subject entity). possible_answers is a JSON-encoded list string. s_pop is entity popularity."
+
+  sciq:
+    hf_id: allenai/sciq
+    hf_config: default
+    splits:
+      - train
+      - validation
+      - test
+    max_per_dataset: 1200
+    notes: "Open-ended short-answer science QA using question and correct_answer ONLY (distractors and support passage excluded)."
+
+splitting:
+  train_frac: 0.60
+  dev_frac: 0.20
+  test_frac: 0.20
+  seed: 42
+  dedup_jaccard_threshold: 0.85
+  group_by_entity: true
+  notes: "Global entity-grouped split: no normalized subject entity appears in more than one split within or across datasets."
