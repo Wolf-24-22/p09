@@ -22,3 +22,8 @@ Chronological phase log (updated after each phase gate passes).
 - Finalized `docs/LABELING_RULE.md`.
 - Tests: `test_prompts.py`, `test_loaders.py`, `test_splits.py`, `test_labels.py`, `test_noise.py`.
 - Gate: `.venv\Scripts\pytest.exe` -> `34 passed in 7.60s`. Tiny smoke pipeline verified dedup (`60 -> 56`, splits `34/11/11`), `assert_no_leakage()`, honest `< 15%` difficulty warning on random model, and blind audit CSV export.
+
+## 2026-12-21 — Phase 3: Uncertainty Baselines [PASS]
+- Implemented `baselines/logprob.py` (mean/min logprob, perplexity, causal streaming variants), `baselines/entropy.py` (mean/max entropy, causal streaming variants), `baselines/p_true.py` (single-pass P(True) self-evaluation), `baselines/verbalized.py` (0–100 parser with explicit `parse_failed` flag), and `baselines/semantic_entropy.py` (lexical + bidirectional NLI clustering via `cross-encoder/nli-deberta-v3-small` with dynamic `id2label` lookup, plus cost dry-run CLI).
+- Tests: `test_logprob.py`, `test_entropy.py`, `test_p_true.py`, `test_verbalized.py`, `test_semantic_entropy.py`.
+- Gate: `.venv\Scripts\pytest.exe` -> `43 passed in 6.51s`. SE dry-run (`config/full.yaml`, 600 dev questions, `k=8`, NLI) -> 1,051.392 TFLOPs, ~25.36 min T4, \$0.00 API cost (`results_smoke/phase3_se_dryrun.json`).
