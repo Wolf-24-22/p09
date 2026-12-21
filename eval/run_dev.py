@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gc
 import hashlib
 import json
 from pathlib import Path
@@ -20,6 +21,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+import torch
 from tqdm import tqdm
 
 from activations.cache import ActivationShardStore, compute_fingerprint
@@ -501,6 +503,14 @@ def run_dev_pipeline(
         with records_path.open("w", encoding="utf-8") as fh:
             for r in records_by_id.values():
                 fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+
+    # Release heavy GPU/CPU models BEFORE loading float16 shards into RAM for sweeps/training.
+    del model, tokenizer, nli_scorer
+    gc.collect()
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()
 
     train_recs = [records_by_id[e.question_id] for e in splits.train]
     dev_recs = [records_by_id[e.question_id] for e in splits.dev]
@@ -837,6 +847,8 @@ def run_dev_pipeline(
         protocol_path=DEFAULT_REPO_ROOT / "docs" / "PROTOCOL.md",
         extra={"best_sweep": best_entry.__dict__, "test_ids_sha256": test_ids_sha256},
     )
+    del acts
+    gc.collect()
     return summary
 
 

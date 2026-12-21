@@ -225,6 +225,7 @@ def load_model_and_tokenizer(
         torch_dtype = torch.bfloat16
 
     kwargs: dict[str, Any] = {"low_cpu_mem_usage": True}
+    used_device_map = False
     if load_in_4bit:
         if target_device.type != "cuda":
             raise RuntimeError("4-bit bitsandbytes loading requires a CUDA GPU.")
@@ -239,14 +240,25 @@ def load_model_and_tokenizer(
             bnb_4bit_use_double_quant=True,
         )
         kwargs["device_map"] = "auto"
+        used_device_map = True
     else:
-        kwargs["torch_dtype"] = torch_dtype
+        kwargs["dtype"] = torch_dtype
+        if target_device.type == "cuda":
+            # Stream weights directly into GPU VRAM so Colab's 12.7 GB System RAM does not OOM.
+            kwargs["device_map"] = {"": target_device}
+            used_device_map = True
 
     try:
         tokenizer = AutoTokenizer.from_pretrained(model_id)
         if tokenizer.pad_token_id is None and tokenizer.eos_token_id is not None:
             tokenizer.pad_token = tokenizer.eos_token
-        model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
+        try:
+            model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
+        except TypeError:
+            # Older transformers versions expect `torch_dtype` instead of `dtype`.
+            if "dtype" in kwargs:
+                kwargs["torch_dtype"] = kwargs.pop("dtype")
+            model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
     except Exception as exc:
         msg = str(exc).lower()
         if any(k in msg for k in ("gated", "401", "403", "unauthorized", "license", "hf_token")):
@@ -255,7 +267,7 @@ def load_model_and_tokenizer(
             ) from exc
         raise
 
-    if not load_in_4bit:
+    if not used_device_map:
         model.to(target_device)
     model.eval()
     return model, tokenizer

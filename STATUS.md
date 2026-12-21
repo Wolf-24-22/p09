@@ -53,3 +53,8 @@ Chronological phase log (updated after each phase gate passes).
 - Updated `notebooks/stageA_colab.ipynb` Cell 2 with `REPO_SLUG="Wolf-24-22/p09"`, optional `GH_TOKEN` Secret auto-detection for private repos, and explicit `sys.path.insert(0, str(REPO_DIR))`.
 - Added regression checks in `tests/test_run_dev.py` asserting SE baseline and SE-weak probe rows appear in `table_main_detection.csv` and `table_noise_d3.csv`.
 - Verification: `.venv\Scripts\pytest.exe` -> `71 passed`; `eval.run_dev --config config/tiny.yaml` -> OK; `HYGIENE OK`.
+
+## 2026-12-21 — Fix Colab System RAM OOM & Idempotent Run All [PASS]
+- `generate/generate.py`: direct-to-GPU weight streaming (`device_map={"": target_device}`) with `dtype` (fallback to `torch_dtype` for older `transformers`) to avoid buffering 3B weights in Colab's 12.7 GB System RAM.
+- `eval/run_dev.py`: per-shard `torch.cuda.empty_cache()`, explicit unload of `model`, `tokenizer`, and `nli_scorer` before loading float16 activation shards into RAM, and cleanup of `acts` at end.
+- `notebooks/stageA_colab.ipynb`: Cell 1 hard-asserts `torch.cuda.is_available()` (prevents silent CPU reconnect OOM); Cells 7 & 9 auto-skip if `stageA_summary.json` already exists on Drive/Kaggle and clear GPU cache between models.
