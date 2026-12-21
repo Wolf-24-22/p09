@@ -16,3 +16,9 @@ Chronological phase log (updated after each phase gate passes).
 - Implemented `activations/cache.py` (SHA-256 fingerprint check, resumable float16 `safetensors` shards, `index.jsonl`, `manifest.json`).
 - Tests: `tests/test_generate.py`, `tests/test_extract.py` (incl. strict future-token causal invariance), `tests/test_cache.py` (incl. resume & fingerprint mismatch).
 - Gate: `.venv\Scripts\pytest.exe` -> `17 passed in 15.44s`. Dry-run `config/full.yaml` -> 2,615.62 MB disk, 7.6 GB VRAM, ~20.48 min on T4. Tiny CPU extraction -> 8 examples saved in `results_smoke/phase1_extract/`.
+
+## 2026-12-21 — Phase 2: Data, Entity-Grouped Splits, Labeling & Audit Tool [PASS]
+- Implemented `data/prompts.py` (`v1` template + fingerprint), `data/loaders.py` (TriviaQA, PopQA JSON `possible_answers` + `s_pop`, open-ended SciQ, loud `DatasetLoadError`, offline tiny synthetic data), `data/splits.py` (trigram Jaccard dedup, global entity-grouped split, LODO views, `assert_no_leakage()`), `data/labels.py` (exact + alias + word-boundary containment, optional cached Groq judge with hard \$2.00 cap + JSONL log, difficulty check, blind audit export & Cohen's kappa scorer), and `data/noise.py` (train-only label noise injection).
+- Finalized `docs/LABELING_RULE.md`.
+- Tests: `test_prompts.py`, `test_loaders.py`, `test_splits.py`, `test_labels.py`, `test_noise.py`.
+- Gate: `.venv\Scripts\pytest.exe` -> `34 passed in 7.60s`. Tiny smoke pipeline verified dedup (`60 -> 56`, splits `34/11/11`), `assert_no_leakage()`, honest `< 15%` difficulty warning on random model, and blind audit CSV export.
