@@ -21,6 +21,7 @@ def run_noise_robustness_experiment(
     C: float = 1.0,
     y_train_em_only: np.ndarray | None = None,
     se_train: np.ndarray | None = None,
+    se_train_indices: Sequence[int] | None = None,
     audit_noise_rate: float | None = None,
 ) -> dict[str, Any]:
     """Evaluate degradation under train-only noise and compare weak supervision sources.
@@ -74,8 +75,18 @@ def run_noise_robustness_experiment(
             }
         )
 
-    if se_train is not None and len(se_train) == len(y_tr):
-        se_reg = SELinearProbe(alpha=10.0).fit(X_train, se_train)
+    X_tr_se: np.ndarray | None = None
+    se_arr: np.ndarray | None = None
+    if se_train is not None and len(se_train) > 0:
+        if se_train_indices is not None and len(se_train_indices) == len(se_train):
+            X_tr_se = X_train[np.asarray(list(se_train_indices), dtype=int)]
+            se_arr = np.asarray(se_train, dtype=np.float64)
+        elif len(se_train) == len(y_tr):
+            X_tr_se = X_train
+            se_arr = np.asarray(se_train, dtype=np.float64)
+
+    if X_tr_se is not None and se_arr is not None and len(se_arr) >= 2:
+        se_reg = SELinearProbe(alpha=10.0).fit(X_tr_se, se_arr)
         reg_probs = se_reg.predict_proba(X_dev)
         rows.append(
             {
@@ -91,7 +102,7 @@ def run_noise_robustness_experiment(
         weak_briers: list[float] = []
         weak_eces: list[float] = []
         for seed in seeds:
-            wp = SEWeakLogisticProbe(C=C, seed=int(seed)).fit_from_se(X_train, se_train)
+            wp = SEWeakLogisticProbe(C=C, seed=int(seed)).fit_from_se(X_tr_se, se_arr)
             probs = wp.predict_proba(X_dev)
             weak_aurocs.append(compute_auroc(y_dv, probs))
             weak_briers.append(compute_brier(y_dv, probs))

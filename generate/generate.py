@@ -174,10 +174,18 @@ def get_num_hidden_layers(model: Any) -> int:
     raise ValueError(f"Could not determine num_hidden_layers for config type {type(cfg).__name__}")
 
 
-def _resolve_device(device: str | torch.device | None) -> torch.device:
-    if device is None:
-        return torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    return torch.device(device)
+def _resolve_device(
+    device: str | torch.device | None,
+    model: Any | None = None,
+) -> torch.device:
+    if device is not None:
+        return torch.device(device)
+    if model is not None:
+        try:
+            return next(model.parameters()).device
+        except (StopIteration, AttributeError):
+            pass
+    return torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
 def load_model_and_tokenizer(
@@ -259,6 +267,27 @@ def _token_strings_from_ids(tokenizer: Any, ids: list[int]) -> list[str]:
     return [tokenizer.decode([tid], skip_special_tokens=False) for tid in ids]
 
 
+def _forward_step(
+    model: Any,
+    input_ids: torch.Tensor,
+    past_key_values: Any | None,
+    use_kv_cache: bool,
+) -> tuple[torch.Tensor, Any | None, bool]:
+    """Run one causal LM step, preferring KV-cache with safe fallback for mock models."""
+    if use_kv_cache:
+        try:
+            if past_key_values is None:
+                out = model(input_ids=input_ids, use_cache=True)
+            else:
+                out = model(input_ids=input_ids[:, -1:], past_key_values=past_key_values, use_cache=True)
+            next_past = getattr(out, "past_key_values", None)
+            return out.logits[0, -1, :].float(), next_past, next_past is not None
+        except TypeError:
+            pass
+    out = model(input_ids=input_ids)
+    return out.logits[0, -1, :].float(), None, False
+
+
 def generate_greedy_with_trace(
     model: Any,
     tokenizer: Any,
@@ -270,7 +299,7 @@ def generate_greedy_with_trace(
     """Run deterministic greedy decoding and collect per-token log-prob & entropy."""
     if max_new_tokens <= 0:
         raise ValueError("max_new_tokens must be >= 1")
-    target_device = _resolve_device(device)
+    target_device = _resolve_device(device, model=model)
     prompt_ids: list[int] = list(tokenizer.encode(prompt, add_special_tokens=True))
     input_ids = torch.tensor([prompt_ids], dtype=torch.long, device=target_device)
     eos_id = getattr(tokenizer, "eos_token_id", None)
@@ -279,11 +308,15 @@ def generate_greedy_with_trace(
     token_logprobs: list[float] = []
     token_entropies: list[float] = []
     stop_reason = "max_new_tokens"
+    past_key_values: Any | None = None
+    use_kv_cache = True
 
     model.eval()
     with torch.no_grad():
         for _ in range(max_new_tokens):
-            logits = model(input_ids=input_ids).logits[0, -1, :].float()
+            logits, past_key_values, use_kv_cache = _forward_step(
+                model, input_ids, past_key_values, use_kv_cache
+            )
             log_probs = F.log_softmax(logits, dim=-1)
             probs = torch.exp(log_probs)
             entropy = float(-(probs * log_probs).sum().item())
@@ -356,7 +389,7 @@ def generate_sampled_answers(
     """Sample ``k`` stochastic completions deterministically with token log-probs."""
     if k <= 0:
         raise ValueError("k must be >= 1")
-    target_device = _resolve_device(device)
+    target_device = _resolve_device(device, model=model)
     prompt_ids: list[int] = list(tokenizer.encode(prompt, add_special_tokens=True))
     eos_id = getattr(tokenizer, "eos_token_id", None)
     gen = torch.Generator(device=target_device)
@@ -369,8 +402,12 @@ def generate_sampled_answers(
             input_ids = torch.tensor([prompt_ids], dtype=torch.long, device=target_device)
             ans_ids: list[int] = []
             ans_lps: list[float] = []
+            past_key_values: Any | None = None
+            use_kv_cache = True
             for _ in range(max_new_tokens):
-                raw_logits = model(input_ids=input_ids).logits[0, -1, :].float()
+                raw_logits, past_key_values, use_kv_cache = _forward_step(
+                    model, input_ids, past_key_values, use_kv_cache
+                )
                 raw_log_probs = F.log_softmax(raw_logits, dim=-1)
                 scaled = raw_logits / max(temperature, 1e-5)
                 filtered = _apply_top_p(scaled, top_p)

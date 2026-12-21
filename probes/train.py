@@ -132,6 +132,7 @@ def train_all_probes(
     mlp_hidden_dim: int = 64,
     mlp_max_epochs: int = 50,
     se_train: np.ndarray | None = None,
+    se_train_indices: list[int] | None = None,
     is_smoke: bool = False,
     h5_limit: float = 0.60,
 ) -> TrainedProbeBundle:
@@ -140,6 +141,19 @@ def train_all_probes(
     X_dv = build_feature_matrix(activations, dev_ids, layer_pos, feature_mode)
     X_tr_last = build_feature_matrix(activations, train_ids, layer_pos, "post_hoc_last")
     X_dv_last = build_feature_matrix(activations, dev_ids, layer_pos, "post_hoc_last")
+
+    has_se = False
+    X_tr_se: np.ndarray | None = None
+    se_arr: np.ndarray | None = None
+    if se_train is not None and len(se_train) > 0:
+        if se_train_indices is not None and len(se_train_indices) == len(se_train):
+            X_tr_se = X_tr[np.asarray(se_train_indices, dtype=int)]
+            se_arr = np.asarray(se_train, dtype=np.float64)
+            has_se = len(se_arr) >= 2
+        elif len(se_train) == len(train_ids):
+            X_tr_se = X_tr
+            se_arr = np.asarray(se_train, dtype=np.float64)
+            has_se = len(se_arr) >= 2
 
     primary_probes: list[L2LogisticProbe] = []
     dev_preds: dict[str, list[np.ndarray]] = {
@@ -151,7 +165,7 @@ def train_all_probes(
     cal_preds: list[np.ndarray] = []
     calibrators: list[PlattCalibrator | IsotonicCalibrator] = []
 
-    if se_train is not None and len(se_train) == len(train_ids):
+    if has_se:
         dev_preds["se_ridge_probe"] = []
         dev_preds["se_weak_logreg"] = []
 
@@ -180,10 +194,10 @@ def train_all_probes(
         sap = SAPLMAProbe(C=C, seed=seed).fit(X_tr_last, y_train)
         dev_preds["saplma_last_token"].append(sap.predict_proba(X_dv_last))
 
-        if se_train is not None and len(se_train) == len(train_ids):
-            se_reg = SELinearProbe(alpha=10.0).fit(X_tr, se_train)
+        if has_se and X_tr_se is not None and se_arr is not None:
+            se_reg = SELinearProbe(alpha=10.0).fit(X_tr_se, se_arr)
             dev_preds["se_ridge_probe"].append(se_reg.predict_proba(X_dv))
-            se_weak = SEWeakLogisticProbe(C=C, seed=seed).fit_from_se(X_tr, se_train)
+            se_weak = SEWeakLogisticProbe(C=C, seed=seed).fit_from_se(X_tr_se, se_arr)
             dev_preds["se_weak_logreg"].append(se_weak.predict_proba(X_dv))
 
     controls = run_controls(

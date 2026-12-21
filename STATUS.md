@@ -46,3 +46,10 @@ Chronological phase log (updated after each phase gate passes).
 - Updated `README.md` and wrote `NEEDS_HUMAN.md` detailing exact **H2 (GPU Stage A)** and **H3 (100-row blind human audit)** steps and PowerShell resume command.
 - Gate: `.venv\Scripts\pytest.exe` -> `71 passed in 25.14s`; tiny `eval.run_dev` smoke OK; `HYGIENE OK`.
 - **Status: STOPPED waiting for H2 + H3 human handoff (`NEEDS_HUMAN.md`).**
+
+## 2026-12-21 — Pre-Colab T4 Readiness Fixes [PASS]
+- Enabled KV-cache (`past_key_values`, `use_cache=True` w/ fallback for mock models) and model-device default in `generate/generate.py` for faster greedy decoding and `k=8` semantic entropy sampling on T4.
+- Updated `eval/run_dev.py`: `tqdm` shard progress bar; DEV-only `P(True)` & verbalized confidence; independent TRAIN and DEV Semantic Entropy subset budgets (seeded on resume); partial-subset SE support in `probes/train.py` and `eval/noise_exp.py`; added `se_ridge_probe` & `se_weak_logreg` to main detection table.
+- Updated `notebooks/stageA_colab.ipynb` Cell 2 with `REPO_SLUG="Wolf-24-22/p09"`, optional `GH_TOKEN` Secret auto-detection for private repos, and explicit `sys.path.insert(0, str(REPO_DIR))`.
+- Added regression checks in `tests/test_run_dev.py` asserting SE baseline and SE-weak probe rows appear in `table_main_detection.csv` and `table_noise_d3.csv`.
+- Verification: `.venv\Scripts\pytest.exe` -> `71 passed`; `eval.run_dev --config config/tiny.yaml` -> OK; `HYGIENE OK`.

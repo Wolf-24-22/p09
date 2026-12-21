@@ -52,3 +52,12 @@ def test_run_dev_tiny_smoke_outputs_all_tables_and_figures(tmp_path: Path) -> No
     for fig_name in REQUIRED_FIGS:
         assert (out_dir / "figures" / fig_name).exists()
         assert (out_dir / "figures" / fig_name).stat().st_size > 1000
+
+    main_csv = (out_dir / "tables" / "table_main_detection.csv").read_text(encoding="utf-8")
+    assert "baseline_semantic_entropy_subset" in main_csv
+    assert "se_ridge_probe" in main_csv
+    assert "se_weak_logreg" in main_csv
+
+    noise_csv = (out_dir / "tables" / "table_noise_d3.csv").read_text(encoding="utf-8")
+    assert "se_ridge_weak" in noise_csv
+    assert "se_binary_weak" in noise_csv

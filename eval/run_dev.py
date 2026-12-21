@@ -20,6 +20,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from tqdm import tqdm
 
 from activations.cache import ActivationShardStore, compute_fingerprint
 from activations.extract import extract_activations_for_example
@@ -401,8 +402,21 @@ def run_dev_pipeline(
     if se_method == "nli" and not is_smoke:
         nli_scorer = DebertaNLIScorer(str(se_cfg.get("nli_model_id", "cross-encoder/nli-deberta-v3-small")))
 
-    se_counts_by_ds: dict[str, int] = {}
-    for s_start in range(0, len(work_examples), shard_size):
+    train_id_set = {e.question_id for e in splits.train}
+    dev_id_set = {e.question_id for e in splits.dev}
+
+    se_counts_train: dict[str, int] = {}
+    se_counts_dev: dict[str, int] = {}
+    for qid, rec in records_by_id.items():
+        if rec.get("semantic_entropy") is not None:
+            ds_name = str(rec["dataset"])
+            if qid in train_id_set:
+                se_counts_train[ds_name] = se_counts_train.get(ds_name, 0) + 1
+            elif qid in dev_id_set:
+                se_counts_dev[ds_name] = se_counts_dev.get(ds_name, 0) + 1
+
+    shard_starts = list(range(0, len(work_examples), shard_size))
+    for s_start in tqdm(shard_starts, desc=f"StageA {model_key} shards", unit="shard"):
         shard_idx = s_start // shard_size
         batch_exs = work_examples[s_start : s_start + shard_size]
         need_act = not store.is_shard_done(shard_idx)
@@ -420,12 +434,22 @@ def run_dev_pipeline(
 
             if ex.question_id not in records_by_id:
                 lbl = label_answer(trace.answer_text, ex.gold_answers, question=ex.question)
-                p_true = score_p_true(model, tokenizer, ex.question, lbl.extracted_answer)
-                verb = score_verbalized_confidence(model, tokenizer, ex.question, lbl.extracted_answer, max_new_tokens=6)
+                is_dev_ex = ex.question_id in dev_id_set
+                # P(True) and verbalized baselines are DEV-only evaluations (saves GPU time on train).
+                if is_dev_ex:
+                    p_true_score: float | None = score_p_true(model, tokenizer, ex.question, lbl.extracted_answer).score_wrong
+                    verb = score_verbalized_confidence(model, tokenizer, ex.question, lbl.extracted_answer, max_new_tokens=6)
+                    verb_score: float | None = verb.score_wrong
+                    verb_failed = verb.parse_failed
+                else:
+                    p_true_score = None
+                    verb_score = None
+                    verb_failed = False
 
                 ds_name = ex.dataset
                 se_score = None
-                if se_counts_by_ds.get(ds_name, 0) < se_max_per_ds:
+                se_counts = se_counts_dev if is_dev_ex else se_counts_train
+                if se_counts.get(ds_name, 0) < se_max_per_ds:
                     samples = generate_sampled_answers(
                         model,
                         tokenizer,
@@ -444,7 +468,7 @@ def run_dev_pipeline(
                         nli_scorer=nli_scorer,
                     )
                     se_score = se_res.weighted_entropy
-                    se_counts_by_ds[ds_name] = se_counts_by_ds.get(ds_name, 0) + 1
+                    se_counts[ds_name] = se_counts.get(ds_name, 0) + 1
 
                 records_by_id[ex.question_id] = {
                     "question_id": ex.question_id,
@@ -466,9 +490,9 @@ def run_dev_pipeline(
                     "max_entropy": score_max_entropy(trace.token_entropies),
                     "streaming_min_logprob": streaming_min_logprob(trace.token_logprobs),
                     "streaming_max_entropy": streaming_max_entropy(trace.token_entropies),
-                    "p_true_score_wrong": p_true.score_wrong,
-                    "verbalized_score_wrong": verb.score_wrong,
-                    "verbalized_parse_failed": verb.parse_failed,
+                    "p_true_score_wrong": p_true_score,
+                    "verbalized_score_wrong": verb_score,
+                    "verbalized_parse_failed": verb_failed,
                     "semantic_entropy": se_score,
                 }
 
@@ -541,11 +565,11 @@ def run_dev_pipeline(
         streaming_only_for_best=True,
     )
 
-    # Optional SE training subset vector
+    # Optional SE training subset vector (works for partial subsets too!)
     se_train_idx = [i for i, r in enumerate(train_recs) if r["semantic_entropy"] is not None]
     se_train_arr = (
         np.array([float(train_recs[i]["semantic_entropy"]) for i in se_train_idx], dtype=np.float64)
-        if len(se_train_idx) == len(train_recs) and len(train_recs) > 0
+        if len(se_train_idx) >= 2
         else None
     )
 
@@ -566,6 +590,7 @@ def run_dev_pipeline(
         mlp_hidden_dim=int(p_cfg.get("mlp_hidden_dim", 16 if is_smoke else 64)),
         mlp_max_epochs=int(p_cfg.get("mlp_max_epochs", 15 if is_smoke else 50)),
         se_train=se_train_arr,
+        se_train_indices=se_train_idx if se_train_arr is not None else None,
         is_smoke=is_smoke,
         h5_limit=h5_limit,
     )
@@ -613,6 +638,11 @@ def run_dev_pipeline(
         "baseline_p_true": scores_by_method["baseline_p_true"],
         "baseline_verbalized": scores_by_method["baseline_verbalized"],
     }
+    for se_probe_name in ("se_ridge_probe", "se_weak_logreg"):
+        if se_probe_name in bundle.dev_preds_by_model:
+            p_se = np.mean(np.stack(bundle.dev_preds_by_model[se_probe_name], axis=0), axis=0)
+            scores_by_method[se_probe_name] = p_se
+            probs_by_method[se_probe_name] = p_se
     main_rows = evaluate_detector_suite(dev_ids, y_dev, scores_by_method, probs_by_method, target_fpr, n_boot, seeds[0])
 
     # Semantic entropy subset row (fixed DEV subset)
@@ -712,6 +742,7 @@ def run_dev_pipeline(
         seeds=seeds,
         C=best_entry.C,
         se_train=se_train_arr,
+        se_train_indices=se_train_idx if se_train_arr is not None else None,
     )
 
     # 8. Cost comparison
