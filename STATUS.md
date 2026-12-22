@@ -65,3 +65,11 @@ Chronological phase log (updated after each phase gate passes).
 - H5 shuffled-label controls clean: `qwen25_3b = 0.5116`, `falcon3_3b = 0.4849` (both `<= 0.60`).
 - Froze `docs/PROTOCOL.md` (`FROZEN: true`, `PROTOCOL_VERSION: v1-frozen`, SHA-256 = `8603f5181b73b50b9009c8931bfd1e83f0ca279dd358f16ee4ee8e222ee69dfe`).
 - Key frozen DEV settings: `qwen25_3b` Layer `24` (`token_causal_mean`, `C=0.01`, Platt cal, 5%-FPR primary thr `0.897434`, D1 traj thr `0.9492364168066252`); `falcon3_3b` Layer `12` (`token_causal_mean`, `C=0.01`, 5%-FPR primary thr `0.903816`, D1 traj thr `0.9851464488606365`).
+
+## 2026-12-22 — Phase 8: Stage B One-Shot TEST Pipeline, Notebook & H2 Handoff [PASS — STOPPED AT H2]
+- Expanded `eval/run_test.py` with `run_stageB_test_pipeline`, `package_stageB_bundle`, `ingest_stageB_bundle`, and `--ingest-stageB` CLI while keeping all 5 one-shot guards intact.
+- Built and validated `notebooks/stageB_colab.ipynb` (8 cells, embeds exact frozen `PROTOCOL_HASH = 8603f5181b73b50b9009c8931bfd1e83f0ca279dd358f16ee4ee8e222ee69dfe`, extracts single frozen layer per model: `L24` for `qwen25_3b`, `L12` for `falcon3_3b`, reuses Stage A `data_jsonl/` and saved `qwen25_3b` probes + Platt calibrator).
+- Added `tests/test_stageB_pipeline.py` (nbformat + AST checks, frozen hash check, package/ingest round-trip, tamper/protocol-mismatch/uncommitted/non-test-ID/H5/rerun guards).
+- Updated `NEEDS_HUMAN.md` for **H2 — GPU Stage B One-Shot TEST**.
+- Gate: `docs/PROTOCOL.md` hash UNCHANGED (`8603f5181b73...`); `.venv\Scripts\pytest.exe` -> `73 passed in 42.71s`; `HYGIENE OK`.
+- **Status: STOPPED waiting for H2 one-shot GPU Stage B (`NEEDS_HUMAN.md`).**
