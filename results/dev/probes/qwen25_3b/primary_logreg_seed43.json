@@ -1,0 +1,10 @@
+{
+  "C": 0.01,
+  "feature_mode": "token_causal_mean",
+  "layer_idx": 24,
+  "layer_pos": 6,
+  "max_iter": 1000,
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "probe_type": "L2LogisticProbe",
+  "seed": 43
+}

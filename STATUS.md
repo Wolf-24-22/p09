@@ -58,3 +58,10 @@ Chronological phase log (updated after each phase gate passes).
 - `generate/generate.py`: direct-to-GPU weight streaming (`device_map={"": target_device}`) with `dtype` (fallback to `torch_dtype` for older `transformers`) to avoid buffering 3B weights in Colab's 12.7 GB System RAM.
 - `eval/run_dev.py`: per-shard `torch.cuda.empty_cache()`, explicit unload of `model`, `tokenizer`, and `nli_scorer` before loading float16 activation shards into RAM, and cleanup of `acts` at end.
 - `notebooks/stageA_colab.ipynb`: Cell 1 hard-asserts `torch.cuda.is_available()` (prevents silent CPU reconnect OOM); Cells 7 & 9 auto-skip if `stageA_summary.json` already exists on Drive/Kaggle and clear GPU cache between models.
+
+## 2026-12-22 — Phase 7: Stage A Ingestion, Human Audit Scoring & Protocol FREEZE [PASS]
+- Converted `results/stageA_incoming/audit_blind_100.xlsx` (100/100 dual-annotated rows) to UTF-8 CSV and ingested `stageA_bundle.tar.gz` (`0ac74a34b12e`, 39 files SHA-256 verified, 717 DEV predictions checked, zero test-ID leakage) into `results/dev/`.
+- Blind human audit (`results/dev/audit_summary.json`): inter-annotator Cohen's kappa = `0.9185` (96/100 consensus, 4 disagreements), human-vs-auto EM kappa = `0.8254`, empirical label noise rate = `0.0833` (`8` EM false negatives, `0` EM false positives).
+- H5 shuffled-label controls clean: `qwen25_3b = 0.5116`, `falcon3_3b = 0.4849` (both `<= 0.60`).
+- Froze `docs/PROTOCOL.md` (`FROZEN: true`, `PROTOCOL_VERSION: v1-frozen`, SHA-256 = `8603f5181b73b50b9009c8931bfd1e83f0ca279dd358f16ee4ee8e222ee69dfe`).
+- Key frozen DEV settings: `qwen25_3b` Layer `24` (`token_causal_mean`, `C=0.01`, Platt cal, 5%-FPR primary thr `0.897434`, D1 traj thr `0.9492364168066252`); `falcon3_3b` Layer `12` (`token_causal_mean`, `C=0.01`, 5%-FPR primary thr `0.903816`, D1 traj thr `0.9851464488606365`).

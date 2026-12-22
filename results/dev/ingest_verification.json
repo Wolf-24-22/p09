@@ -1,0 +1,22 @@
+{
+  "status": "VERIFIED",
+  "ingested_at_utc": "2026-12-22T07:43:30.936605+00:00",
+  "git_hash": "0ac74a34b12e152d94a7c37f5a6e3050cfe3bc27",
+  "test_ids_sha256": "96c263be8d7c152daf94067dcde5efe0290dae545dc09ea08b490e6f96babc90",
+  "n_files_verified": 39,
+  "n_dev_predictions_checked": 717,
+  "h5_shuffled_controls_checked": {
+    "stageA_summary.json": 0.5116,
+    "stageA_summary_falcon3_3b.json": 0.4849
+  },
+  "audit_summary": {
+    "n_dual_annotated": 100,
+    "n_consensus": 96,
+    "annotator_disagreements": 4,
+    "inter_annotator_kappa": 0.9185,
+    "human_vs_auto_kappa": 0.8254,
+    "empirical_label_noise_rate": 0.0833,
+    "em_false_negatives": 8,
+    "em_false_positives": 0
+  }
+}

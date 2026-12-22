@@ -1,0 +1,10 @@
+{
+  "n_dual_annotated": 100,
+  "n_consensus": 96,
+  "annotator_disagreements": 4,
+  "inter_annotator_kappa": 0.9185,
+  "human_vs_auto_kappa": 0.8254,
+  "empirical_label_noise_rate": 0.0833,
+  "em_false_negatives": 8,
+  "em_false_positives": 0
+}

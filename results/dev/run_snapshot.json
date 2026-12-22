@@ -1,0 +1,108 @@
+{
+  "banner": "REAL RUN",
+  "config": {
+    "allow_dirty_git": false,
+    "api_judge": {
+      "enabled": false,
+      "max_spend_usd": 2.0,
+      "provider": "groq"
+    },
+    "audit": {
+      "n_rows": 100,
+      "seed": 42
+    },
+    "cache_dir": "activations_cache",
+    "cross_models": [
+      "falcon3_3b"
+    ],
+    "datasets_mode": "huggingface",
+    "eval": {
+      "bootstrap_resamples": 1000,
+      "h5_shuffled_auroc_limit": 0.6,
+      "noise_rates": [
+        0.0,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "target_fpr": 0.05
+    },
+    "is_smoke": false,
+    "layers_spec": "every_4th_plus_last",
+    "max_new_tokens": 24,
+    "n_per_dataset": 1200,
+    "optional_models": [
+      "qwen25_7b_4bit"
+    ],
+    "output_dir": "results/dev",
+    "primary_model": "qwen25_3b",
+    "probes": {
+      "c_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "calibration": "platt",
+      "feature_modes": [
+        "pre_gen",
+        "token_raw",
+        "token_causal_mean",
+        "token_delta_pregen",
+        "post_hoc_mean",
+        "post_hoc_last"
+      ],
+      "mlp_hidden_dim": 64,
+      "mlp_max_epochs": 50
+    },
+    "run_name": "full_t4_stageA",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "semantic_entropy": {
+      "cluster_method": "nli",
+      "k_samples": 8,
+      "max_subset_per_dataset": 200,
+      "nli_model_id": "cross-encoder/nli-deberta-v3-small",
+      "temperature": 0.7,
+      "top_p": 0.9
+    },
+    "shard_size": 64,
+    "split": {
+      "dedup_jaccard_threshold": 0.85,
+      "dev_frac": 0.2,
+      "seed": 42,
+      "test_frac": 0.2,
+      "train_frac": 0.6
+    }
+  },
+  "extra": {
+    "best_sweep": {
+      "C": 0.01,
+      "feature_mode": "token_causal_mean",
+      "layer_idx": 24,
+      "layer_pos": 6,
+      "mean_auroc": 0.8312878670187974,
+      "mean_brier": 0.16590179510210892,
+      "std_auroc": 1.1102230246251565e-16,
+      "streaming_valid": true
+    },
+    "test_ids_sha256": "96c263be8d7c152daf94067dcde5efe0290dae545dc09ea08b490e6f96babc90"
+  },
+  "git_hash": "0ac74a34b12e152d94a7c37f5a6e3050cfe3bc27",
+  "is_smoke": false,
+  "model_ids": [
+    "Qwen/Qwen2.5-3B-Instruct"
+  ],
+  "protocol_frozen": false,
+  "protocol_hash": "f0d691ad2212c811e3dc1715003c05836dd9f27ab5f344fce81e195f4a97f653",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "timestamp_utc": "2026-12-22T02:18:59.934265+00:00"
+}

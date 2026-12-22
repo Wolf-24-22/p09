@@ -1,0 +1,20 @@
+{
+  "banner": "REAL RUN",
+  "difficulty": {
+    "popqa": {
+      "n": 941,
+      "accuracy": 0.1498,
+      "warning": "WARNING: popqa greedy accuracy 15.0% < 15% (too hard / sparse positives)."
+    },
+    "sciq": {
+      "n": 938,
+      "accuracy": 0.4904,
+      "warning": null
+    },
+    "triviaqa": {
+      "n": 989,
+      "accuracy": 0.4004,
+      "warning": null
+    }
+  }
+}
