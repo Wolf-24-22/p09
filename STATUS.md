@@ -73,3 +73,12 @@ Chronological phase log (updated after each phase gate passes).
 - Updated `NEEDS_HUMAN.md` for **H2 — GPU Stage B One-Shot TEST**.
 - Gate: `docs/PROTOCOL.md` hash UNCHANGED (`8603f5181b73...`); `.venv\Scripts\pytest.exe` -> `73 passed in 42.71s`; `HYGIENE OK`.
 - **Status: STOPPED waiting for H2 one-shot GPU Stage B (`NEEDS_HUMAN.md`).**
+
+## 2026-12-22 — Phase 9: Stage B TEST Ingest, Final Analysis, Streamlit Demo & Docs [PASS — FINISHED Case A]
+- Ingested verified Stage B one-shot TEST bundle (`cfb7cb0bc95ad797443c0b74f5f79ee3464da37b`, `29` files SHA-256 verified, `1434` TEST predictions checked, frozen `PROTOCOL_HASH = 8603f5181b73b50b9009c8931bfd1e83f0ca279dd358f16ee4ee8e222ee69dfe` unchanged) into `results/test/`.
+- H5 shuffled-label controls clean on TEST: `qwen25_3b = 0.4557`, `falcon3_3b = 0.4979` (both `<= 0.60`).
+- Headline Qwen2.5-3B TEST: `logreg_primary_raw` AUROC `0.8126` `[0.7777, 0.8424]`, `logreg_primary_cal` ECE `0.0334`, Brier `0.1639`, frozen DEV thr TPR/FPR `0.3573 / 0.0451`; D1 streaming lead-time recall `0.3763` at traj FPR `0.0451` (median `2.0` tokens early, `0.3333` fraction); `small_mlp` `0.8381`; `saplma_last_token` `0.6645`; question-length control `0.6324`.
+- Built and executed `notebooks/analysis.ipynb` in-place via `nbclient` reading exclusively from `results/dev/` and `results/test/` (`9/9` code cells executed with outputs, `0` errors).
+- Implemented `demo/helpers.py`, `demo/app.py` (Streamlit 1.68, offline real Qwen2.5-3B DEV examples + live tiny CPU model, zero `unsafe_allow_html`, zero `use_container_width`, `alt=` on all charts/tables, non-color text risk labels), and `tests/test_demo.py` (AppTest + notebook checks).
+- Verified Streamlit demo headless via `/_stcore/health` and `/_stcore/agent/interact`.
+- Finalized `README.md`, `FINAL_STATUS.md`, and `NEEDS_HUMAN.md` (marked resolved). `docs/RELATED_WORK.md` intentionally preserved as human TODO stub.

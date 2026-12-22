@@ -1,0 +1,75 @@
+{
+  "banner": "ONE-SHOT TEST RUN",
+  "split": "test",
+  "model_key": "qwen25_3b",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "git_hash": "cfb7cb0bc95ad797443c0b74f5f79ee3464da37b",
+  "protocol_hash": "8603f5181b73b50b9009c8931bfd1e83f0ca279dd358f16ee4ee8e222ee69dfe",
+  "test_ids_sha256": "96c263be8d7c152daf94067dcde5efe0290dae545dc09ea08b490e6f96babc90",
+  "loaded_frozen_stageA_probes": true,
+  "frozen_layer_idx": 24,
+  "frozen_feature_mode": "token_causal_mean",
+  "frozen_C": 0.01,
+  "frozen_primary_threshold": 0.897434,
+  "frozen_leadtime_threshold": 0.9492364168066252,
+  "test_tpr_at_frozen_dev_threshold": 0.3573,
+  "test_fpr_at_frozen_dev_threshold": 0.0451,
+  "audit_noise_rate_from_stageA": 0.0833,
+  "controls": {
+    "shuffled_label": {
+      "seed_aurocs": [
+        0.48992305826083943,
+        0.4146189304405088,
+        0.4624215852770942
+      ],
+      "mean_auroc": 0.4557,
+      "std_auroc": 0.0311,
+      "h5_limit": 0.6,
+      "flagged_h5": false
+    },
+    "random_direction": {
+      "seed_aurocs": [
+        0.5544310816899456,
+        0.555332201157592,
+        0.4760423526149794
+      ],
+      "mean_auroc": 0.5286,
+      "std_auroc": 0.0372
+    },
+    "question_length_only": {
+      "auroc": 0.6324
+    }
+  },
+  "difficulty": {
+    "popqa": {
+      "n": 244,
+      "accuracy": 0.1516,
+      "warning": null
+    },
+    "sciq": {
+      "n": 262,
+      "accuracy": 0.4504,
+      "warning": null
+    },
+    "triviaqa": {
+      "n": 211,
+      "accuracy": 0.4218,
+      "warning": null
+    }
+  },
+  "cost": {
+    "hidden_size": 2048,
+    "avg_tokens": 3.9149232914923293,
+    "model_params_b": 3.0,
+    "se_k": 8,
+    "probe_flops_per_token": 4096.0,
+    "probe_flops_per_question": 16035.52580195258,
+    "probe_latency_ms_per_token": 0.011258,
+    "probe_latency_ms_per_question": 0.0441,
+    "se_flops_per_question": 1191000000000.0,
+    "se_extra_generations": 8,
+    "se_flops_ratio_vs_probe": 74272587.9,
+    "se_estimated_t4_sec_per_question": 0.6
+  },
+  "verbalized_parse_failure_rate": 0.0
+}

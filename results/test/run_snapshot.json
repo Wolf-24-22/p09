@@ -1,0 +1,100 @@
+{
+  "banner": "REAL RUN",
+  "config": {
+    "allow_dirty_git": false,
+    "api_judge": {
+      "enabled": false,
+      "max_spend_usd": 2.0,
+      "provider": "groq"
+    },
+    "audit": {
+      "n_rows": 100,
+      "seed": 42
+    },
+    "cache_dir": "activations_cache",
+    "cross_models": [
+      "falcon3_3b"
+    ],
+    "datasets_mode": "huggingface",
+    "eval": {
+      "bootstrap_resamples": 1000,
+      "h5_shuffled_auroc_limit": 0.6,
+      "noise_rates": [
+        0.0,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "target_fpr": 0.05
+    },
+    "is_smoke": false,
+    "layers_spec": "every_4th_plus_last",
+    "max_new_tokens": 24,
+    "n_per_dataset": 1200,
+    "optional_models": [
+      "qwen25_7b_4bit"
+    ],
+    "output_dir": "results/dev",
+    "primary_model": "qwen25_3b",
+    "probes": {
+      "c_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "calibration": "platt",
+      "feature_modes": [
+        "pre_gen",
+        "token_raw",
+        "token_causal_mean",
+        "token_delta_pregen",
+        "post_hoc_mean",
+        "post_hoc_last"
+      ],
+      "mlp_hidden_dim": 64,
+      "mlp_max_epochs": 50
+    },
+    "run_name": "full_t4_stageA",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "semantic_entropy": {
+      "cluster_method": "nli",
+      "k_samples": 8,
+      "max_subset_per_dataset": 200,
+      "nli_model_id": "cross-encoder/nli-deberta-v3-small",
+      "temperature": 0.7,
+      "top_p": 0.9
+    },
+    "shard_size": 64,
+    "split": {
+      "dedup_jaccard_threshold": 0.85,
+      "dev_frac": 0.2,
+      "seed": 42,
+      "test_frac": 0.2,
+      "train_frac": 0.6
+    }
+  },
+  "extra": {
+    "one_shot_test": true,
+    "protocol_hash": "8603f5181b73b50b9009c8931bfd1e83f0ca279dd358f16ee4ee8e222ee69dfe",
+    "test_ids_sha256": "96c263be8d7c152daf94067dcde5efe0290dae545dc09ea08b490e6f96babc90"
+  },
+  "git_hash": "cfb7cb0bc95ad797443c0b74f5f79ee3464da37b",
+  "is_smoke": false,
+  "model_ids": [
+    "Qwen/Qwen2.5-3B-Instruct"
+  ],
+  "protocol_frozen": true,
+  "protocol_hash": "8603f5181b73b50b9009c8931bfd1e83f0ca279dd358f16ee4ee8e222ee69dfe",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "timestamp_utc": "2026-12-22T08:55:26.601321+00:00"
+}

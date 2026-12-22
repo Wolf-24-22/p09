@@ -1,0 +1,5 @@
+method,feature_mode,streaming_valid,threshold,target_fpr,achieved_trajectory_fpr,n_correct,n_wrong,n_wrong_detected,detection_recall,mean_fire_fraction,median_fire_fraction,mean_lead_fraction,mean_tokens_before_end,median_tokens_before_end,frac_fired_before_answer_span
+probe_token_causal_mean_frozen_tau,token_causal_mean,True,0.9851464488606365,0.05,0.0372,188,529,143,0.2703,0.309,0.25,0.691,4.6643,4.0,0.0057
+probe_pre_gen,pre_gen,True,0.9385185914903909,0.05,0.0479,188,529,95,0.1796,0.0,0.0,1.0,6.7053,6.0,0.1796
+stream_min_logprob,token_raw,True,1.675318717957543,0.05,0.0479,188,529,137,0.259,0.4077,0.3333,0.5923,4.4234,3.0,0.0151
+stream_max_entropy,token_raw,True,3.3180973529825675,0.05,0.0479,188,529,184,0.3478,0.359,0.3333,0.641,4.6467,3.0,0.0208

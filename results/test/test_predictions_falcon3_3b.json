@@ -1,0 +1,5738 @@
+[
+  {
+    "question_id": "popqa_738838",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9212356306366992,
+    "logreg_cal": 0.9212356306366992,
+    "popularity": 113.0
+  },
+  {
+    "question_id": "sciq_02936",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.6429881894429536,
+    "logreg_cal": 0.6429881894429536,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_3736",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9773350888089309,
+    "logreg_cal": 0.9773350888089309,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6270204",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9512346782354152,
+    "logreg_cal": 0.9512346782354152,
+    "popularity": 581.0
+  },
+  {
+    "question_id": "triviaqa_qb_388",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8690986730466919,
+    "logreg_cal": 0.8690986730466919,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00492",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9725020784600992,
+    "logreg_cal": 0.9725020784600992,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4192425",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9990462263944956,
+    "logreg_cal": 0.9990462263944956,
+    "popularity": 38.0
+  },
+  {
+    "question_id": "popqa_6498315",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5517980522628436,
+    "logreg_cal": 0.5517980522628436,
+    "popularity": 77.0
+  },
+  {
+    "question_id": "popqa_2774555",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8829422956060969,
+    "logreg_cal": 0.8829422956060969,
+    "popularity": 9249.0
+  },
+  {
+    "question_id": "popqa_6087260",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7184784527212663,
+    "logreg_cal": 0.7184784527212663,
+    "popularity": 241.0
+  },
+  {
+    "question_id": "popqa_6273897",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9674341649873708,
+    "logreg_cal": 0.9674341649873708,
+    "popularity": 1437.0
+  },
+  {
+    "question_id": "popqa_5724952",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9530615433584159,
+    "logreg_cal": 0.9530615433584159,
+    "popularity": 147.0
+  },
+  {
+    "question_id": "popqa_1662253",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9199623876501294,
+    "logreg_cal": 0.9199623876501294,
+    "popularity": 121.0
+  },
+  {
+    "question_id": "triviaqa_dpql_2806",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8876327808678884,
+    "logreg_cal": 0.8876327808678884,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_3236",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.33623733255468397,
+    "logreg_cal": 0.33623733255468397,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1442188",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.6499380608297318,
+    "logreg_cal": 0.6499380608297318,
+    "popularity": 2937.0
+  },
+  {
+    "question_id": "sciq_01966",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7549394186990206,
+    "logreg_cal": 0.7549394186990206,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5089563",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9088983579841076,
+    "logreg_cal": 0.9088983579841076,
+    "popularity": 1249.0
+  },
+  {
+    "question_id": "triviaqa_qz_5918",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9045115946813477,
+    "logreg_cal": 0.9045115946813477,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5358173",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9107847893104773,
+    "logreg_cal": 0.9107847893104773,
+    "popularity": 220.0
+  },
+  {
+    "question_id": "sciq_04652",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.41368458373728734,
+    "logreg_cal": 0.41368458373728734,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3319",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.4829687653306987,
+    "logreg_cal": 0.4829687653306987,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_2744",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.666121396001025,
+    "logreg_cal": 0.666121396001025,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1830615",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6324381588417972,
+    "logreg_cal": 0.6324381588417972,
+    "popularity": 2741.0
+  },
+  {
+    "question_id": "popqa_5773375",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.870128008678018,
+    "logreg_cal": 0.870128008678018,
+    "popularity": 128.0
+  },
+  {
+    "question_id": "popqa_5504875",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8076323931549186,
+    "logreg_cal": 0.8076323931549186,
+    "popularity": 282.0
+  },
+  {
+    "question_id": "sciq_00940",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.8698805468292949,
+    "logreg_cal": 0.8698805468292949,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04570",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.8154310760835585,
+    "logreg_cal": 0.8154310760835585,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6289461",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.743045136572433,
+    "logreg_cal": 0.743045136572433,
+    "popularity": 330.0
+  },
+  {
+    "question_id": "triviaqa_qz_5346",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9966389990373549,
+    "logreg_cal": 0.9966389990373549,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4630284",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.954819225024678,
+    "logreg_cal": 0.954819225024678,
+    "popularity": 56.0
+  },
+  {
+    "question_id": "popqa_5926377",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9965632162813046,
+    "logreg_cal": 0.9965632162813046,
+    "popularity": 257.0
+  },
+  {
+    "question_id": "triviaqa_qb_153",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.13074885057241964,
+    "logreg_cal": 0.13074885057241964,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_2217",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.4631128625745921,
+    "logreg_cal": 0.4631128625745921,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4533704",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6229983019805901,
+    "logreg_cal": 0.6229983019805901,
+    "popularity": 567.0
+  },
+  {
+    "question_id": "triviaqa_tc_1816",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9741247442769597,
+    "logreg_cal": 0.9741247442769597,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00174",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8702342933911916,
+    "logreg_cal": 0.8702342933911916,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2885537",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9750091710018386,
+    "logreg_cal": 0.9750091710018386,
+    "popularity": 2804.0
+  },
+  {
+    "question_id": "sciq_01334",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.01020898585600847,
+    "logreg_cal": 0.01020898585600847,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01534",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9649897339243562,
+    "logreg_cal": 0.9649897339243562,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_675",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.990185416153751,
+    "logreg_cal": 0.990185416153751,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3917655",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9959351976578549,
+    "logreg_cal": 0.9959351976578549,
+    "popularity": 60.0
+  },
+  {
+    "question_id": "sciq_04632",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.14662683292401968,
+    "logreg_cal": 0.14662683292401968,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04536",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.861162005336959,
+    "logreg_cal": 0.861162005336959,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02890",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.01016011520126905,
+    "logreg_cal": 0.01016011520126905,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_3987",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7175635718203258,
+    "logreg_cal": 0.7175635718203258,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03230",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.07970193577172911,
+    "logreg_cal": 0.07970193577172911,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3468",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.26526548206147854,
+    "logreg_cal": 0.26526548206147854,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5931235",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9946638510744327,
+    "logreg_cal": 0.9946638510744327,
+    "popularity": 87.0
+  },
+  {
+    "question_id": "popqa_5079256",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9824343905043783,
+    "logreg_cal": 0.9824343905043783,
+    "popularity": 233.0
+  },
+  {
+    "question_id": "triviaqa_tc_304",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9265546516208903,
+    "logreg_cal": 0.9265546516208903,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02138",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.19175473804167717,
+    "logreg_cal": 0.19175473804167717,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4577146",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8919046565975691,
+    "logreg_cal": 0.8919046565975691,
+    "popularity": 1139.0
+  },
+  {
+    "question_id": "sciq_02748",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9803310778827323,
+    "logreg_cal": 0.9803310778827323,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3597399",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8920731038702763,
+    "logreg_cal": 0.8920731038702763,
+    "popularity": 430.0
+  },
+  {
+    "question_id": "triviaqa_qb_733",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.008156809440253905,
+    "logreg_cal": 0.008156809440253905,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00072",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.04642558951285567,
+    "logreg_cal": 0.04642558951285567,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1754590",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9282148468925965,
+    "logreg_cal": 0.9282148468925965,
+    "popularity": 683.0
+  },
+  {
+    "question_id": "popqa_3228628",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.4997282600552098,
+    "logreg_cal": 0.4997282600552098,
+    "popularity": 86.0
+  },
+  {
+    "question_id": "sciq_04490",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.002711204025892333,
+    "logreg_cal": 0.002711204025892333,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3424258",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.1699254140940574,
+    "logreg_cal": 0.1699254140940574,
+    "popularity": 1323.0
+  },
+  {
+    "question_id": "sciq_01160",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.2568465613424339,
+    "logreg_cal": 0.2568465613424339,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01608",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.6978086736662941,
+    "logreg_cal": 0.6978086736662941,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03636",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.988487916838615,
+    "logreg_cal": 0.988487916838615,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03896",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.3974463738692903,
+    "logreg_cal": 0.3974463738692903,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2491290",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9309926303275343,
+    "logreg_cal": 0.9309926303275343,
+    "popularity": 144.0
+  },
+  {
+    "question_id": "triviaqa_tc_1365",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.36684965669618946,
+    "logreg_cal": 0.36684965669618946,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02082",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.05359265763082376,
+    "logreg_cal": 0.05359265763082376,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3393810",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.21070847478136756,
+    "logreg_cal": 0.21070847478136756,
+    "popularity": 797.0
+  },
+  {
+    "question_id": "popqa_4814012",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5404727520093414,
+    "logreg_cal": 0.5404727520093414,
+    "popularity": 1534.0
+  },
+  {
+    "question_id": "popqa_5773162",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8160654755356823,
+    "logreg_cal": 0.8160654755356823,
+    "popularity": 2144.0
+  },
+  {
+    "question_id": "triviaqa_qz_1825",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7024860075441858,
+    "logreg_cal": 0.7024860075441858,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01660",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.01161462777947368,
+    "logreg_cal": 0.01161462777947368,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01600",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.3147800520108553,
+    "logreg_cal": 0.3147800520108553,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_5912",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9804595964457695,
+    "logreg_cal": 0.9804595964457695,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1029484",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9952661067287661,
+    "logreg_cal": 0.9952661067287661,
+    "popularity": 3987.0
+  },
+  {
+    "question_id": "popqa_3918710",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8323088424589006,
+    "logreg_cal": 0.8323088424589006,
+    "popularity": 69.0
+  },
+  {
+    "question_id": "popqa_18294",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.981657026757404,
+    "logreg_cal": 0.981657026757404,
+    "popularity": 3808.0
+  },
+  {
+    "question_id": "popqa_994728",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6466424775445495,
+    "logreg_cal": 0.6466424775445495,
+    "popularity": 216.0
+  },
+  {
+    "question_id": "popqa_5119986",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9891950838637577,
+    "logreg_cal": 0.9891950838637577,
+    "popularity": 269.0
+  },
+  {
+    "question_id": "triviaqa_qb_4127",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9990722672433545,
+    "logreg_cal": 0.9990722672433545,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_5715",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6621482854884336,
+    "logreg_cal": 0.6621482854884336,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6148672",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.2125357649157136,
+    "logreg_cal": 0.2125357649157136,
+    "popularity": 12082.0
+  },
+  {
+    "question_id": "triviaqa_qb_5777",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5776403986695973,
+    "logreg_cal": 0.5776403986695973,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6307191",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8978466161432447,
+    "logreg_cal": 0.8978466161432447,
+    "popularity": 77948.0
+  },
+  {
+    "question_id": "popqa_1545923",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9861299413920454,
+    "logreg_cal": 0.9861299413920454,
+    "popularity": 1954.0
+  },
+  {
+    "question_id": "popqa_1492499",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9885161463045534,
+    "logreg_cal": 0.9885161463045534,
+    "popularity": 1040.0
+  },
+  {
+    "question_id": "sciq_01474",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5310761037134749,
+    "logreg_cal": 0.5310761037134749,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_9969",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9588696830630622,
+    "logreg_cal": 0.9588696830630622,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03658",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9824553928998948,
+    "logreg_cal": 0.9824553928998948,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1338317",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8186280480541522,
+    "logreg_cal": 0.8186280480541522,
+    "popularity": 111.0
+  },
+  {
+    "question_id": "sciq_00750",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.12475231371518421,
+    "logreg_cal": 0.12475231371518421,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01832",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.441346177047885,
+    "logreg_cal": 0.441346177047885,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_446779",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9493948218409577,
+    "logreg_cal": 0.9493948218409577,
+    "popularity": 213.0
+  },
+  {
+    "question_id": "sciq_04474",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7897146077221628,
+    "logreg_cal": 0.7897146077221628,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_76",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8429939837466741,
+    "logreg_cal": 0.8429939837466741,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03340",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.06524547157920994,
+    "logreg_cal": 0.06524547157920994,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3576639",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9924539145737242,
+    "logreg_cal": 0.9924539145737242,
+    "popularity": 175.0
+  },
+  {
+    "question_id": "sciq_00672",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.03343029108084111,
+    "logreg_cal": 0.03343029108084111,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5945575",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9795751742867361,
+    "logreg_cal": 0.9795751742867361,
+    "popularity": 440.0
+  },
+  {
+    "question_id": "popqa_4918130",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8952086098924118,
+    "logreg_cal": 0.8952086098924118,
+    "popularity": 311.0
+  },
+  {
+    "question_id": "sciq_04726",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.6569569513049396,
+    "logreg_cal": 0.6569569513049396,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_2484",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9883003823109329,
+    "logreg_cal": 0.9883003823109329,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00878",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.5930714771762258,
+    "logreg_cal": 0.5930714771762258,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_6217",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5548015929211233,
+    "logreg_cal": 0.5548015929211233,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_9245",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9670111484569515,
+    "logreg_cal": 0.9670111484569515,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_298",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.989423442402849,
+    "logreg_cal": 0.989423442402849,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_1884",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.26778398634314754,
+    "logreg_cal": 0.26778398634314754,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2740658",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8758916204002786,
+    "logreg_cal": 0.8758916204002786,
+    "popularity": 78912.0
+  },
+  {
+    "question_id": "sciq_02710",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.9675365843902158,
+    "logreg_cal": 0.9675365843902158,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_280",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8024133623284863,
+    "logreg_cal": 0.8024133623284863,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00404",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8387350741118826,
+    "logreg_cal": 0.8387350741118826,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04080",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9916544753844492,
+    "logreg_cal": 0.9916544753844492,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04054",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.12210777378543063,
+    "logreg_cal": 0.12210777378543063,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00424",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.6671775821455156,
+    "logreg_cal": 0.6671775821455156,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00964",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5153632450407645,
+    "logreg_cal": 0.5153632450407645,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03144",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.08275649806155663,
+    "logreg_cal": 0.08275649806155663,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01224",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.010530075708121277,
+    "logreg_cal": 0.010530075708121277,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2847200",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9703158794691434,
+    "logreg_cal": 0.9703158794691434,
+    "popularity": 171.0
+  },
+  {
+    "question_id": "popqa_277549",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.25707592000695617,
+    "logreg_cal": 0.25707592000695617,
+    "popularity": 116390.0
+  },
+  {
+    "question_id": "triviaqa_qb_7389",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9944762311743648,
+    "logreg_cal": 0.9944762311743648,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03412",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.2455831435263046,
+    "logreg_cal": 0.2455831435263046,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2605667",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.585443217254496,
+    "logreg_cal": 0.585443217254496,
+    "popularity": 298.0
+  },
+  {
+    "question_id": "sciq_01992",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.2810576862684557,
+    "logreg_cal": 0.2810576862684557,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1258451",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9664488572237544,
+    "logreg_cal": 0.9664488572237544,
+    "popularity": 367.0
+  },
+  {
+    "question_id": "popqa_2101249",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9870359388258313,
+    "logreg_cal": 0.9870359388258313,
+    "popularity": 258.0
+  },
+  {
+    "question_id": "triviaqa_tc_261",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9412130484337445,
+    "logreg_cal": 0.9412130484337445,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_1914",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.012211174795746698,
+    "logreg_cal": 0.012211174795746698,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_760398",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.49814559595808,
+    "logreg_cal": 0.49814559595808,
+    "popularity": 161.0
+  },
+  {
+    "question_id": "sciq_02650",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5500008816512223,
+    "logreg_cal": 0.5500008816512223,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_4152",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9850031229268564,
+    "logreg_cal": 0.9850031229268564,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01528",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.2401666304525828,
+    "logreg_cal": 0.2401666304525828,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6365723",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9856766814123622,
+    "logreg_cal": 0.9856766814123622,
+    "popularity": 403.0
+  },
+  {
+    "question_id": "sciq_00362",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.01354066084835231,
+    "logreg_cal": 0.01354066084835231,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1245440",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8200315107222532,
+    "logreg_cal": 0.8200315107222532,
+    "popularity": 3417.0
+  },
+  {
+    "question_id": "triviaqa_tc_1124",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9150165410234972,
+    "logreg_cal": 0.9150165410234972,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_4225",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.2712323469306647,
+    "logreg_cal": 0.2712323469306647,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01168",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.5041493322510996,
+    "logreg_cal": 0.5041493322510996,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_125",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9993646095785023,
+    "logreg_cal": 0.9993646095785023,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01706",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8109878695626555,
+    "logreg_cal": 0.8109878695626555,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03130",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7757041942853582,
+    "logreg_cal": 0.7757041942853582,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1701577",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6135294501481044,
+    "logreg_cal": 0.6135294501481044,
+    "popularity": 1098.0
+  },
+  {
+    "question_id": "popqa_3919096",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9115759246211895,
+    "logreg_cal": 0.9115759246211895,
+    "popularity": 757.0
+  },
+  {
+    "question_id": "sciq_03940",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.044479983985696504,
+    "logreg_cal": 0.044479983985696504,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_559",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8661729983242156,
+    "logreg_cal": 0.8661729983242156,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5215853",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9470188976303681,
+    "logreg_cal": 0.9470188976303681,
+    "popularity": 606.0
+  },
+  {
+    "question_id": "popqa_4180541",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5936607858090492,
+    "logreg_cal": 0.5936607858090492,
+    "popularity": 309.0
+  },
+  {
+    "question_id": "popqa_2843976",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9862937021789083,
+    "logreg_cal": 0.9862937021789083,
+    "popularity": 326.0
+  },
+  {
+    "question_id": "triviaqa_dpql_768",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9283439793329639,
+    "logreg_cal": 0.9283439793329639,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04516",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7022647147587042,
+    "logreg_cal": 0.7022647147587042,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01190",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.00015845460872626057,
+    "logreg_cal": 0.00015845460872626057,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00614",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.4127231274595846,
+    "logreg_cal": 0.4127231274595846,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00882",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7281759237580664,
+    "logreg_cal": 0.7281759237580664,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00628",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.17765433575916986,
+    "logreg_cal": 0.17765433575916986,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04184",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.03271686831898768,
+    "logreg_cal": 0.03271686831898768,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02500",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.6904874496288649,
+    "logreg_cal": 0.6904874496288649,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02676",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.0053193433113308845,
+    "logreg_cal": 0.0053193433113308845,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02296",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.07897819855980062,
+    "logreg_cal": 0.07897819855980062,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03992",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.2646170712336615,
+    "logreg_cal": 0.2646170712336615,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_5351",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9994540725754466,
+    "logreg_cal": 0.9994540725754466,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03906",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8697629921381909,
+    "logreg_cal": 0.8697629921381909,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04766",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.055340448554004384,
+    "logreg_cal": 0.055340448554004384,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01246",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.39040840998269805,
+    "logreg_cal": 0.39040840998269805,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2084516",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.93840213671001,
+    "logreg_cal": 0.93840213671001,
+    "popularity": 850.0
+  },
+  {
+    "question_id": "sciq_04618",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.01570545885948021,
+    "logreg_cal": 0.01570545885948021,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02876",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9174587592875415,
+    "logreg_cal": 0.9174587592875415,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_6278",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.4066573218709732,
+    "logreg_cal": 0.4066573218709732,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_wh_522",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8954385018475751,
+    "logreg_cal": 0.8954385018475751,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3255449",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7372583731212224,
+    "logreg_cal": 0.7372583731212224,
+    "popularity": 1865.0
+  },
+  {
+    "question_id": "sciq_04590",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7758987741666967,
+    "logreg_cal": 0.7758987741666967,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03202",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.35659861324309955,
+    "logreg_cal": 0.35659861324309955,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_1545",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.940073979072781,
+    "logreg_cal": 0.940073979072781,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1642428",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5364270719822352,
+    "logreg_cal": 0.5364270719822352,
+    "popularity": 369.0
+  },
+  {
+    "question_id": "triviaqa_qb_3798",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9895256155444193,
+    "logreg_cal": 0.9895256155444193,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00682",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.25279479570799274,
+    "logreg_cal": 0.25279479570799274,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03708",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.7330758682328918,
+    "logreg_cal": 0.7330758682328918,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_564506",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.9013062658505243,
+    "logreg_cal": 0.9013062658505243,
+    "popularity": 95.0
+  },
+  {
+    "question_id": "sciq_01404",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7209861944539783,
+    "logreg_cal": 0.7209861944539783,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_51",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9806424481633962,
+    "logreg_cal": 0.9806424481633962,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_888",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9790191434210458,
+    "logreg_cal": 0.9790191434210458,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2009603",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8735535952385106,
+    "logreg_cal": 0.8735535952385106,
+    "popularity": 414.0
+  },
+  {
+    "question_id": "popqa_2975905",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9825551005863001,
+    "logreg_cal": 0.9825551005863001,
+    "popularity": 139.0
+  },
+  {
+    "question_id": "triviaqa_qb_6853",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.020771622142501667,
+    "logreg_cal": 0.020771622142501667,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2657296",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.2332510952896455,
+    "logreg_cal": 0.2332510952896455,
+    "popularity": 110.0
+  },
+  {
+    "question_id": "sciq_00738",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.20540642368114673,
+    "logreg_cal": 0.20540642368114673,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4626587",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9545967610099836,
+    "logreg_cal": 0.9545967610099836,
+    "popularity": 66.0
+  },
+  {
+    "question_id": "popqa_6288333",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.25239870854622504,
+    "logreg_cal": 0.25239870854622504,
+    "popularity": 291114.0
+  },
+  {
+    "question_id": "triviaqa_tc_1128",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6821204587989489,
+    "logreg_cal": 0.6821204587989489,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_1365",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9873968869004625,
+    "logreg_cal": 0.9873968869004625,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4886017",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7632412380082466,
+    "logreg_cal": 0.7632412380082466,
+    "popularity": 485.0
+  },
+  {
+    "question_id": "popqa_3362656",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9872581123488547,
+    "logreg_cal": 0.9872581123488547,
+    "popularity": 13.0
+  },
+  {
+    "question_id": "popqa_3581916",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.972193811305616,
+    "logreg_cal": 0.972193811305616,
+    "popularity": 390.0
+  },
+  {
+    "question_id": "triviaqa_qz_1074",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8753336774937677,
+    "logreg_cal": 0.8753336774937677,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3995",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9992594653870186,
+    "logreg_cal": 0.9992594653870186,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_5175",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8204962561590466,
+    "logreg_cal": 0.8204962561590466,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_wh_451",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.9346165690027664,
+    "logreg_cal": 0.9346165690027664,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01610",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9818461142027228,
+    "logreg_cal": 0.9818461142027228,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_7482",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.47810724001425225,
+    "logreg_cal": 0.47810724001425225,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03634",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.005259221513138057,
+    "logreg_cal": 0.005259221513138057,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03192",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.3152506154187951,
+    "logreg_cal": 0.3152506154187951,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02570",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.2742811480443847,
+    "logreg_cal": 0.2742811480443847,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02214",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.1574546678342698,
+    "logreg_cal": 0.1574546678342698,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03590",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.024276298038468855,
+    "logreg_cal": 0.024276298038468855,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_189279",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.7904115078873,
+    "logreg_cal": 0.7904115078873,
+    "popularity": 8857.0
+  },
+  {
+    "question_id": "popqa_6417254",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9906489057971101,
+    "logreg_cal": 0.9906489057971101,
+    "popularity": 10697.0
+  },
+  {
+    "question_id": "sciq_03910",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.46554999434312355,
+    "logreg_cal": 0.46554999434312355,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2082843",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9418839962591683,
+    "logreg_cal": 0.9418839962591683,
+    "popularity": 8666.0
+  },
+  {
+    "question_id": "sciq_01970",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.14391380559553227,
+    "logreg_cal": 0.14391380559553227,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4052269",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8885082651053448,
+    "logreg_cal": 0.8885082651053448,
+    "popularity": 306.0
+  },
+  {
+    "question_id": "triviaqa_dpql_2327",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.19560722111676945,
+    "logreg_cal": 0.19560722111676945,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_2456",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.7543936902205147,
+    "logreg_cal": 0.7543936902205147,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_4305",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.003033081162513335,
+    "logreg_cal": 0.003033081162513335,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3987120",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9688173112518296,
+    "logreg_cal": 0.9688173112518296,
+    "popularity": 434.0
+  },
+  {
+    "question_id": "triviaqa_wh_1305",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.2188179482026722,
+    "logreg_cal": 0.2188179482026722,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00922",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.019369897095708834,
+    "logreg_cal": 0.019369897095708834,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_wh_1179",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9686109355077296,
+    "logreg_cal": 0.9686109355077296,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02132",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7234353704876023,
+    "logreg_cal": 0.7234353704876023,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03418",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.2410484932984824,
+    "logreg_cal": 0.2410484932984824,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_8798",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.916738043241808,
+    "logreg_cal": 0.916738043241808,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_4017",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8070578661096853,
+    "logreg_cal": 0.8070578661096853,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4530016",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9836251020992449,
+    "logreg_cal": 0.9836251020992449,
+    "popularity": 116.0
+  },
+  {
+    "question_id": "triviaqa_tc_626",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9585615301587577,
+    "logreg_cal": 0.9585615301587577,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3310098",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.977874124902267,
+    "logreg_cal": 0.977874124902267,
+    "popularity": 9708.0
+  },
+  {
+    "question_id": "triviaqa_dpql_2873",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9407471307800992,
+    "logreg_cal": 0.9407471307800992,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_2182",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.982826816559003,
+    "logreg_cal": 0.982826816559003,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_83115",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9263545880761911,
+    "logreg_cal": 0.9263545880761911,
+    "popularity": 117.0
+  },
+  {
+    "question_id": "popqa_4325726",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9935130637251334,
+    "logreg_cal": 0.9935130637251334,
+    "popularity": 468.0
+  },
+  {
+    "question_id": "sciq_02726",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7719780822281276,
+    "logreg_cal": 0.7719780822281276,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_4226",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9851058240736229,
+    "logreg_cal": 0.9851058240736229,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_266419",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9542107880140982,
+    "logreg_cal": 0.9542107880140982,
+    "popularity": 96.0
+  },
+  {
+    "question_id": "sciq_03996",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.03722725879120287,
+    "logreg_cal": 0.03722725879120287,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_728892",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7807652262372454,
+    "logreg_cal": 0.7807652262372454,
+    "popularity": 2035.0
+  },
+  {
+    "question_id": "popqa_1567459",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9365054386082724,
+    "logreg_cal": 0.9365054386082724,
+    "popularity": 93.0
+  },
+  {
+    "question_id": "popqa_2038506",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8871838390358997,
+    "logreg_cal": 0.8871838390358997,
+    "popularity": 295.0
+  },
+  {
+    "question_id": "sciq_01472",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.980646196727805,
+    "logreg_cal": 0.980646196727805,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3424",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9796565666908951,
+    "logreg_cal": 0.9796565666908951,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_wh_893",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9443473667408272,
+    "logreg_cal": 0.9443473667408272,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_1341",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8009498733937472,
+    "logreg_cal": 0.8009498733937472,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1406824",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7516493719515437,
+    "logreg_cal": 0.7516493719515437,
+    "popularity": 114.0
+  },
+  {
+    "question_id": "triviaqa_tc_1152",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8849886871787452,
+    "logreg_cal": 0.8849886871787452,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01378",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.12222786697051237,
+    "logreg_cal": 0.12222786697051237,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_63",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.9903220881691585,
+    "logreg_cal": 0.9903220881691585,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03042",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5213387339842741,
+    "logreg_cal": 0.5213387339842741,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_1115",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9863866735688404,
+    "logreg_cal": 0.9863866735688404,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00446",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.515988712208019,
+    "logreg_cal": 0.515988712208019,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2899647",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8021808498842627,
+    "logreg_cal": 0.8021808498842627,
+    "popularity": 196.0
+  },
+  {
+    "question_id": "triviaqa_qb_2932",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.39532678722277764,
+    "logreg_cal": 0.39532678722277764,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_2818",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.6708334939697483,
+    "logreg_cal": 0.6708334939697483,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02320",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.054035537701789406,
+    "logreg_cal": 0.054035537701789406,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_3752",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9936007419456322,
+    "logreg_cal": 0.9936007419456322,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03316",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.2635703826711745,
+    "logreg_cal": 0.2635703826711745,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04630",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9396886499369653,
+    "logreg_cal": 0.9396886499369653,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02150",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.05436129153840271,
+    "logreg_cal": 0.05436129153840271,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6003558",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9446286766875968,
+    "logreg_cal": 0.9446286766875968,
+    "popularity": 79.0
+  },
+  {
+    "question_id": "popqa_2961690",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8529182781605648,
+    "logreg_cal": 0.8529182781605648,
+    "popularity": 62.0
+  },
+  {
+    "question_id": "popqa_1303570",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9968928002323564,
+    "logreg_cal": 0.9968928002323564,
+    "popularity": 15503.0
+  },
+  {
+    "question_id": "popqa_1447265",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.97982064312693,
+    "logreg_cal": 0.97982064312693,
+    "popularity": 348.0
+  },
+  {
+    "question_id": "triviaqa_qb_203",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.00692732183526153,
+    "logreg_cal": 0.00692732183526153,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_724502",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.986223265417325,
+    "logreg_cal": 0.986223265417325,
+    "popularity": 221.0
+  },
+  {
+    "question_id": "sciq_00820",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.48752852548291425,
+    "logreg_cal": 0.48752852548291425,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_1858",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.5779869047341462,
+    "logreg_cal": 0.5779869047341462,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_1380",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9639050927381095,
+    "logreg_cal": 0.9639050927381095,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_4411",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9849735259206756,
+    "logreg_cal": 0.9849735259206756,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5900142",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9866995517835946,
+    "logreg_cal": 0.9866995517835946,
+    "popularity": 57.0
+  },
+  {
+    "question_id": "triviaqa_tc_1943",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8195324105052052,
+    "logreg_cal": 0.8195324105052052,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02526",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.421216345464694,
+    "logreg_cal": 0.421216345464694,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00574",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.11656361195513497,
+    "logreg_cal": 0.11656361195513497,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3054",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9913921716032146,
+    "logreg_cal": 0.9913921716032146,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_8444",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9723373047683245,
+    "logreg_cal": 0.9723373047683245,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03212",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.8389601996713517,
+    "logreg_cal": 0.8389601996713517,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2320182",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.928508566778635,
+    "logreg_cal": 0.928508566778635,
+    "popularity": 1237.0
+  },
+  {
+    "question_id": "triviaqa_qz_1684",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.995137618502311,
+    "logreg_cal": 0.995137618502311,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02180",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.091501367614628,
+    "logreg_cal": 0.091501367614628,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3553978",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.985177744636338,
+    "logreg_cal": 0.985177744636338,
+    "popularity": 1440.0
+  },
+  {
+    "question_id": "popqa_186809",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8979611225779899,
+    "logreg_cal": 0.8979611225779899,
+    "popularity": 52880.0
+  },
+  {
+    "question_id": "popqa_5291073",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9887209800154252,
+    "logreg_cal": 0.9887209800154252,
+    "popularity": 63.0
+  },
+  {
+    "question_id": "triviaqa_dpql_2792",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9901964577152921,
+    "logreg_cal": 0.9901964577152921,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04240",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.9974447189900566,
+    "logreg_cal": 0.9974447189900566,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5060276",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5973319883270117,
+    "logreg_cal": 0.5973319883270117,
+    "popularity": 56.0
+  },
+  {
+    "question_id": "sciq_00786",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.007843176815487109,
+    "logreg_cal": 0.007843176815487109,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00054",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.49967775171434675,
+    "logreg_cal": 0.49967775171434675,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1780291",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9706845489498708,
+    "logreg_cal": 0.9706845489498708,
+    "popularity": 157.0
+  },
+  {
+    "question_id": "sciq_02074",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.0757016591275583,
+    "logreg_cal": 0.0757016591275583,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04506",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9735695003011292,
+    "logreg_cal": 0.9735695003011292,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_3129",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.0049246009377106855,
+    "logreg_cal": 0.0049246009377106855,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00066",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.3747546299219042,
+    "logreg_cal": 0.3747546299219042,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03214",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5891663577922982,
+    "logreg_cal": 0.5891663577922982,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02312",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9065883657351904,
+    "logreg_cal": 0.9065883657351904,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2189830",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9082128431364961,
+    "logreg_cal": 0.9082128431364961,
+    "popularity": 289.0
+  },
+  {
+    "question_id": "sciq_04206",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.46982843561422544,
+    "logreg_cal": 0.46982843561422544,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01458",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8997339212483747,
+    "logreg_cal": 0.8997339212483747,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_782698",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7125089553410721,
+    "logreg_cal": 0.7125089553410721,
+    "popularity": 2188.0
+  },
+  {
+    "question_id": "popqa_4321260",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9981843789869428,
+    "logreg_cal": 0.9981843789869428,
+    "popularity": 2360.0
+  },
+  {
+    "question_id": "triviaqa_qb_4776",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9102978601028616,
+    "logreg_cal": 0.9102978601028616,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5440620",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9982472188708313,
+    "logreg_cal": 0.9982472188708313,
+    "popularity": 23.0
+  },
+  {
+    "question_id": "sciq_02364",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5772911539228553,
+    "logreg_cal": 0.5772911539228553,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4246734",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9633124439991425,
+    "logreg_cal": 0.9633124439991425,
+    "popularity": 87.0
+  },
+  {
+    "question_id": "triviaqa_qb_565",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.20420272108400814,
+    "logreg_cal": 0.20420272108400814,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_1387",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9365403892620231,
+    "logreg_cal": 0.9365403892620231,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02384",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.15836572390784545,
+    "logreg_cal": 0.15836572390784545,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3607382",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8969898433226796,
+    "logreg_cal": 0.8969898433226796,
+    "popularity": 1159.0
+  },
+  {
+    "question_id": "sciq_04302",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9501983840324263,
+    "logreg_cal": 0.9501983840324263,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02794",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.9923647072533089,
+    "logreg_cal": 0.9923647072533089,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04706",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9528453653613146,
+    "logreg_cal": 0.9528453653613146,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_2589",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.4276522922494475,
+    "logreg_cal": 0.4276522922494475,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03248",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.5840045794882357,
+    "logreg_cal": 0.5840045794882357,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02620",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.0069283117528091106,
+    "logreg_cal": 0.0069283117528091106,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_1173",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9889962940040653,
+    "logreg_cal": 0.9889962940040653,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5905586",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9489436575718434,
+    "logreg_cal": 0.9489436575718434,
+    "popularity": 779.0
+  },
+  {
+    "question_id": "popqa_3677562",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.3607730215686003,
+    "logreg_cal": 0.3607730215686003,
+    "popularity": 6798.0
+  },
+  {
+    "question_id": "sciq_01018",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8817764489769205,
+    "logreg_cal": 0.8817764489769205,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_223",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9822464939577649,
+    "logreg_cal": 0.9822464939577649,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02302",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.34291616791298113,
+    "logreg_cal": 0.34291616791298113,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5301052",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7715436345448422,
+    "logreg_cal": 0.7715436345448422,
+    "popularity": 540.0
+  },
+  {
+    "question_id": "popqa_5604342",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9513501380942287,
+    "logreg_cal": 0.9513501380942287,
+    "popularity": 64.0
+  },
+  {
+    "question_id": "triviaqa_qz_3040",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.3319771676568564,
+    "logreg_cal": 0.3319771676568564,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_5235",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9858900328170931,
+    "logreg_cal": 0.9858900328170931,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1181931",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.994742719078557,
+    "logreg_cal": 0.994742719078557,
+    "popularity": 495.0
+  },
+  {
+    "question_id": "popqa_6012169",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9782625568609186,
+    "logreg_cal": 0.9782625568609186,
+    "popularity": 175.0
+  },
+  {
+    "question_id": "triviaqa_dpql_4687",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.041176645680588715,
+    "logreg_cal": 0.041176645680588715,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1485343",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9739558801000948,
+    "logreg_cal": 0.9739558801000948,
+    "popularity": 6463.0
+  },
+  {
+    "question_id": "sciq_02100",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.22305122301191474,
+    "logreg_cal": 0.22305122301191474,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04772",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9541614802356485,
+    "logreg_cal": 0.9541614802356485,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_1462",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9601911807025226,
+    "logreg_cal": 0.9601911807025226,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03668",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.9846698337335341,
+    "logreg_cal": 0.9846698337335341,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01512",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9773555244006348,
+    "logreg_cal": 0.9773555244006348,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01198",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9628595987905081,
+    "logreg_cal": 0.9628595987905081,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04070",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.016941836648420472,
+    "logreg_cal": 0.016941836648420472,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00952",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.11931826904034372,
+    "logreg_cal": 0.11931826904034372,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00122",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.015645951985501443,
+    "logreg_cal": 0.015645951985501443,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04072",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9564749286766282,
+    "logreg_cal": 0.9564749286766282,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01406",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9975698604385995,
+    "logreg_cal": 0.9975698604385995,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_wh_542",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9443993140104171,
+    "logreg_cal": 0.9443993140104171,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04156",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.9862914110947009,
+    "logreg_cal": 0.9862914110947009,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03648",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.14868220677916413,
+    "logreg_cal": 0.14868220677916413,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6290818",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9592482073021897,
+    "logreg_cal": 0.9592482073021897,
+    "popularity": 4061.0
+  },
+  {
+    "question_id": "popqa_4711830",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8856312721795118,
+    "logreg_cal": 0.8856312721795118,
+    "popularity": 48.0
+  },
+  {
+    "question_id": "popqa_3528786",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9967136534953781,
+    "logreg_cal": 0.9967136534953781,
+    "popularity": 467.0
+  },
+  {
+    "question_id": "popqa_246622",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.995081439605976,
+    "logreg_cal": 0.995081439605976,
+    "popularity": 12433.0
+  },
+  {
+    "question_id": "triviaqa_qb_5303",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.9903024906460381,
+    "logreg_cal": 0.9903024906460381,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_404",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9796529578767185,
+    "logreg_cal": 0.9796529578767185,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02348",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9425389115583306,
+    "logreg_cal": 0.9425389115583306,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1419550",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9186399828313377,
+    "logreg_cal": 0.9186399828313377,
+    "popularity": 170.0
+  },
+  {
+    "question_id": "triviaqa_tc_2481",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.3489743097135524,
+    "logreg_cal": 0.3489743097135524,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02250",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.046393886626461774,
+    "logreg_cal": 0.046393886626461774,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_9993",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9982665284635437,
+    "logreg_cal": 0.9982665284635437,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00564",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7124351739686333,
+    "logreg_cal": 0.7124351739686333,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2069668",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9686712517957036,
+    "logreg_cal": 0.9686712517957036,
+    "popularity": 492.0
+  },
+  {
+    "question_id": "triviaqa_qb_9805",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9339419715696863,
+    "logreg_cal": 0.9339419715696863,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03394",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.31006017662557106,
+    "logreg_cal": 0.31006017662557106,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_9361",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9521061278055294,
+    "logreg_cal": 0.9521061278055294,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_290814",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8952861647337066,
+    "logreg_cal": 0.8952861647337066,
+    "popularity": 230.0
+  },
+  {
+    "question_id": "popqa_5070392",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9482128339047448,
+    "logreg_cal": 0.9482128339047448,
+    "popularity": 6537.0
+  },
+  {
+    "question_id": "sciq_04768",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.003184870747436479,
+    "logreg_cal": 0.003184870747436479,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_940200",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8881852608839939,
+    "logreg_cal": 0.8881852608839939,
+    "popularity": 56.0
+  },
+  {
+    "question_id": "sciq_00830",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.1333094817851016,
+    "logreg_cal": 0.1333094817851016,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03182",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.6818333847380768,
+    "logreg_cal": 0.6818333847380768,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03822",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.7607442478072649,
+    "logreg_cal": 0.7607442478072649,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04280",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.0005560626773306851,
+    "logreg_cal": 0.0005560626773306851,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00398",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7674692132412759,
+    "logreg_cal": 0.7674692132412759,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02594",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9614215001494116,
+    "logreg_cal": 0.9614215001494116,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00460",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9144977483752633,
+    "logreg_cal": 0.9144977483752633,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_881",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.967410574017736,
+    "logreg_cal": 0.967410574017736,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01974",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.12906389883800579,
+    "logreg_cal": 0.12906389883800579,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5600889",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7526547776164717,
+    "logreg_cal": 0.7526547776164717,
+    "popularity": 714.0
+  },
+  {
+    "question_id": "triviaqa_tc_653",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.14176467055163144,
+    "logreg_cal": 0.14176467055163144,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00748",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8904975584855294,
+    "logreg_cal": 0.8904975584855294,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2289674",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8710954249256986,
+    "logreg_cal": 0.8710954249256986,
+    "popularity": 1264.0
+  },
+  {
+    "question_id": "triviaqa_dpql_4902",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9523632797419963,
+    "logreg_cal": 0.9523632797419963,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02606",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.827776110088259,
+    "logreg_cal": 0.827776110088259,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2823825",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.6553838120733292,
+    "logreg_cal": 0.6553838120733292,
+    "popularity": 125.0
+  },
+  {
+    "question_id": "popqa_6533853",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9817099403758612,
+    "logreg_cal": 0.9817099403758612,
+    "popularity": 2315.0
+  },
+  {
+    "question_id": "popqa_2737157",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8758493213911981,
+    "logreg_cal": 0.8758493213911981,
+    "popularity": 64.0
+  },
+  {
+    "question_id": "popqa_5963123",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8439378729843479,
+    "logreg_cal": 0.8439378729843479,
+    "popularity": 178.0
+  },
+  {
+    "question_id": "triviaqa_qb_6588",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.35846657584350977,
+    "logreg_cal": 0.35846657584350977,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02670",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7995711739630283,
+    "logreg_cal": 0.7995711739630283,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1147160",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9961868945465936,
+    "logreg_cal": 0.9961868945465936,
+    "popularity": 21119.0
+  },
+  {
+    "question_id": "triviaqa_tc_759",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8362597521785272,
+    "logreg_cal": 0.8362597521785272,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_631825",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7085235584102731,
+    "logreg_cal": 0.7085235584102731,
+    "popularity": 10026.0
+  },
+  {
+    "question_id": "popqa_6539492",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9096820096732046,
+    "logreg_cal": 0.9096820096732046,
+    "popularity": 155.0
+  },
+  {
+    "question_id": "sciq_00576",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5620312223569921,
+    "logreg_cal": 0.5620312223569921,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1556434",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9496260459016262,
+    "logreg_cal": 0.9496260459016262,
+    "popularity": 12215.0
+  },
+  {
+    "question_id": "triviaqa_qb_10156",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9738899665966775,
+    "logreg_cal": 0.9738899665966775,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04568",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.885954216917237,
+    "logreg_cal": 0.885954216917237,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_4002",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9293613946643782,
+    "logreg_cal": 0.9293613946643782,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_827",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6402727824890504,
+    "logreg_cal": 0.6402727824890504,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02958",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.887413951793986,
+    "logreg_cal": 0.887413951793986,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_1111",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.906405119321108,
+    "logreg_cal": 0.906405119321108,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01530",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.18452369720568565,
+    "logreg_cal": 0.18452369720568565,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5316162",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.925982276493817,
+    "logreg_cal": 0.925982276493817,
+    "popularity": 85312.0
+  },
+  {
+    "question_id": "popqa_2951170",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9967670634914856,
+    "logreg_cal": 0.9967670634914856,
+    "popularity": 994.0
+  },
+  {
+    "question_id": "triviaqa_dpql_5135",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7808407639213893,
+    "logreg_cal": 0.7808407639213893,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2746781",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.47272190496423755,
+    "logreg_cal": 0.47272190496423755,
+    "popularity": 100.0
+  },
+  {
+    "question_id": "popqa_3083621",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8294623314704427,
+    "logreg_cal": 0.8294623314704427,
+    "popularity": 5315.0
+  },
+  {
+    "question_id": "triviaqa_tc_56",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.994593265579501,
+    "logreg_cal": 0.994593265579501,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4179149",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6802862624498184,
+    "logreg_cal": 0.6802862624498184,
+    "popularity": 1594.0
+  },
+  {
+    "question_id": "popqa_3746560",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9136283053087993,
+    "logreg_cal": 0.9136283053087993,
+    "popularity": 65.0
+  },
+  {
+    "question_id": "sciq_00220",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.9944770532272557,
+    "logreg_cal": 0.9944770532272557,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_wh_156",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9372821219037314,
+    "logreg_cal": 0.9372821219037314,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_5071",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9759904753059913,
+    "logreg_cal": 0.9759904753059913,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01014",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.8981787461118392,
+    "logreg_cal": 0.8981787461118392,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04600",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.4483370783973137,
+    "logreg_cal": 0.4483370783973137,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4569009",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9981133156026486,
+    "logreg_cal": 0.9981133156026486,
+    "popularity": 181.0
+  },
+  {
+    "question_id": "popqa_5021801",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9023224482876583,
+    "logreg_cal": 0.9023224482876583,
+    "popularity": 178.0
+  },
+  {
+    "question_id": "triviaqa_qz_4147",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.4924227845098737,
+    "logreg_cal": 0.4924227845098737,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_3708",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.40218894677367184,
+    "logreg_cal": 0.40218894677367184,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01674",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8842138611272946,
+    "logreg_cal": 0.8842138611272946,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_980",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.014302224325486062,
+    "logreg_cal": 0.014302224325486062,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4349875",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9226385870546386,
+    "logreg_cal": 0.9226385870546386,
+    "popularity": 257.0
+  },
+  {
+    "question_id": "triviaqa_dpql_3580",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.993526489101245,
+    "logreg_cal": 0.993526489101245,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03180",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.6236402474025737,
+    "logreg_cal": 0.6236402474025737,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_2498",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.4275027090701709,
+    "logreg_cal": 0.4275027090701709,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_7894",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.10504201271247705,
+    "logreg_cal": 0.10504201271247705,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2533751",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9986517662264552,
+    "logreg_cal": 0.9986517662264552,
+    "popularity": 553.0
+  },
+  {
+    "question_id": "popqa_3868065",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8332329537146547,
+    "logreg_cal": 0.8332329537146547,
+    "popularity": 51795.0
+  },
+  {
+    "question_id": "popqa_1056000",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9715246417198639,
+    "logreg_cal": 0.9715246417198639,
+    "popularity": 43.0
+  },
+  {
+    "question_id": "triviaqa_tc_2914",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.48787753151482227,
+    "logreg_cal": 0.48787753151482227,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_938",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8749540401190204,
+    "logreg_cal": 0.8749540401190204,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_2379",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.34883097069206953,
+    "logreg_cal": 0.34883097069206953,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_197030",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9445058191263541,
+    "logreg_cal": 0.9445058191263541,
+    "popularity": 172.0
+  },
+  {
+    "question_id": "sciq_00530",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7382026338932158,
+    "logreg_cal": 0.7382026338932158,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4610786",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9528455131634841,
+    "logreg_cal": 0.9528455131634841,
+    "popularity": 965.0
+  },
+  {
+    "question_id": "triviaqa_dpql_3600",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9884406898862691,
+    "logreg_cal": 0.9884406898862691,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1486783",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.988184896257042,
+    "logreg_cal": 0.988184896257042,
+    "popularity": 321.0
+  },
+  {
+    "question_id": "triviaqa_dpql_323",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.7558734038649807,
+    "logreg_cal": 0.7558734038649807,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_167666",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.857169936165115,
+    "logreg_cal": 0.857169936165115,
+    "popularity": 143.0
+  },
+  {
+    "question_id": "popqa_5564282",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.980888090674103,
+    "logreg_cal": 0.980888090674103,
+    "popularity": 509.0
+  },
+  {
+    "question_id": "popqa_1866996",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9747534335347661,
+    "logreg_cal": 0.9747534335347661,
+    "popularity": 1483.0
+  },
+  {
+    "question_id": "popqa_223230",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8158254279897555,
+    "logreg_cal": 0.8158254279897555,
+    "popularity": 618.0
+  },
+  {
+    "question_id": "triviaqa_dpql_1743",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9816855525813946,
+    "logreg_cal": 0.9816855525813946,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02692",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.5349835516630067,
+    "logreg_cal": 0.5349835516630067,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_1535",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.0016162265948906865,
+    "logreg_cal": 0.0016162265948906865,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4915538",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8528757808449754,
+    "logreg_cal": 0.8528757808449754,
+    "popularity": 108.0
+  },
+  {
+    "question_id": "popqa_4346605",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9784631478021796,
+    "logreg_cal": 0.9784631478021796,
+    "popularity": 52.0
+  },
+  {
+    "question_id": "popqa_5930534",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9538831078696014,
+    "logreg_cal": 0.9538831078696014,
+    "popularity": 52017.0
+  },
+  {
+    "question_id": "popqa_3039252",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.10639852104944343,
+    "logreg_cal": 0.10639852104944343,
+    "popularity": 54047.0
+  },
+  {
+    "question_id": "triviaqa_dpql_2291",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9708407785291534,
+    "logreg_cal": 0.9708407785291534,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1695756",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7876073795889932,
+    "logreg_cal": 0.7876073795889932,
+    "popularity": 873.0
+  },
+  {
+    "question_id": "sciq_00512",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8870165934906007,
+    "logreg_cal": 0.8870165934906007,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_149",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7277564477735137,
+    "logreg_cal": 0.7277564477735137,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_4281",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9923960194878193,
+    "logreg_cal": 0.9923960194878193,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03358",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.022749453364941104,
+    "logreg_cal": 0.022749453364941104,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_wh_1043",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9050558667067318,
+    "logreg_cal": 0.9050558667067318,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_wh_1046",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5010011263036599,
+    "logreg_cal": 0.5010011263036599,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01316",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.6773275878502941,
+    "logreg_cal": 0.6773275878502941,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03934",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.4724886117641017,
+    "logreg_cal": 0.4724886117641017,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02228",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.5496769195927261,
+    "logreg_cal": 0.5496769195927261,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3463679",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9486286495784481,
+    "logreg_cal": 0.9486286495784481,
+    "popularity": 672.0
+  },
+  {
+    "question_id": "triviaqa_qb_1009",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9974240529228567,
+    "logreg_cal": 0.9974240529228567,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_224059",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.22726427741037672,
+    "logreg_cal": 0.22726427741037672,
+    "popularity": 2254.0
+  },
+  {
+    "question_id": "sciq_01680",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.8604931282704377,
+    "logreg_cal": 0.8604931282704377,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03324",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.48157629715978945,
+    "logreg_cal": 0.48157629715978945,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_1067",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8038369199572674,
+    "logreg_cal": 0.8038369199572674,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2604710",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8621611712410897,
+    "logreg_cal": 0.8621611712410897,
+    "popularity": 941.0
+  },
+  {
+    "question_id": "triviaqa_dpql_3312",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9212415750616586,
+    "logreg_cal": 0.9212415750616586,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6003858",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9251390901604175,
+    "logreg_cal": 0.9251390901604175,
+    "popularity": 360.0
+  },
+  {
+    "question_id": "triviaqa_qz_6391",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.24116824180700322,
+    "logreg_cal": 0.24116824180700322,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2609028",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.4815097759509523,
+    "logreg_cal": 0.4815097759509523,
+    "popularity": 130.0
+  },
+  {
+    "question_id": "triviaqa_dpql_3818",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.014147235080424337,
+    "logreg_cal": 0.014147235080424337,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04430",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.3850243981186392,
+    "logreg_cal": 0.3850243981186392,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_2134",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9403181544887227,
+    "logreg_cal": 0.9403181544887227,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1184585",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9507902123706605,
+    "logreg_cal": 0.9507902123706605,
+    "popularity": 42.0
+  },
+  {
+    "question_id": "popqa_6440806",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.29835367811410746,
+    "logreg_cal": 0.29835367811410746,
+    "popularity": 6578.0
+  },
+  {
+    "question_id": "popqa_5108784",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9017728115264151,
+    "logreg_cal": 0.9017728115264151,
+    "popularity": 194.0
+  },
+  {
+    "question_id": "triviaqa_qz_2419",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.99491431221731,
+    "logreg_cal": 0.99491431221731,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03534",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.4319997334560168,
+    "logreg_cal": 0.4319997334560168,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04550",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.4930341494742878,
+    "logreg_cal": 0.4930341494742878,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_5097",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.1104373103250958,
+    "logreg_cal": 0.1104373103250958,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03490",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.6953758958298358,
+    "logreg_cal": 0.6953758958298358,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4225256",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9375531550799036,
+    "logreg_cal": 0.9375531550799036,
+    "popularity": 102.0
+  },
+  {
+    "question_id": "triviaqa_dpql_3790",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9084285767182859,
+    "logreg_cal": 0.9084285767182859,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_6028",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.991183619424345,
+    "logreg_cal": 0.991183619424345,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_5802",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9957626452351124,
+    "logreg_cal": 0.9957626452351124,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_5368",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6716956685707348,
+    "logreg_cal": 0.6716956685707348,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03308",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.41762240927690003,
+    "logreg_cal": 0.41762240927690003,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00276",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5734900063484313,
+    "logreg_cal": 0.5734900063484313,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4601630",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9426051704141317,
+    "logreg_cal": 0.9426051704141317,
+    "popularity": 159.0
+  },
+  {
+    "question_id": "sciq_00828",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.256164619090952,
+    "logreg_cal": 0.256164619090952,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02294",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.19917002320156238,
+    "logreg_cal": 0.19917002320156238,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04422",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.2743144510452557,
+    "logreg_cal": 0.2743144510452557,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_1354",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9531671430998091,
+    "logreg_cal": 0.9531671430998091,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1617892",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9883644567372808,
+    "logreg_cal": 0.9883644567372808,
+    "popularity": 1156.0
+  },
+  {
+    "question_id": "triviaqa_wh_1264",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.17818249300984235,
+    "logreg_cal": 0.17818249300984235,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00502",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.2611275187368811,
+    "logreg_cal": 0.2611275187368811,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03806",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.4449420906364468,
+    "logreg_cal": 0.4449420906364468,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_4130",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9642524508769429,
+    "logreg_cal": 0.9642524508769429,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_wh_187",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8101159520250022,
+    "logreg_cal": 0.8101159520250022,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_969340",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9770745590831179,
+    "logreg_cal": 0.9770745590831179,
+    "popularity": 5497.0
+  },
+  {
+    "question_id": "triviaqa_qb_6622",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.004952658662988673,
+    "logreg_cal": 0.004952658662988673,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02830",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.07270392674619867,
+    "logreg_cal": 0.07270392674619867,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04668",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.05864494003897037,
+    "logreg_cal": 0.05864494003897037,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_4613",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.5504509555069586,
+    "logreg_cal": 0.5504509555069586,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02240",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.02689754919888969,
+    "logreg_cal": 0.02689754919888969,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3101008",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.2849276947004046,
+    "logreg_cal": 0.2849276947004046,
+    "popularity": 77.0
+  },
+  {
+    "question_id": "sciq_04300",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.9036988973085566,
+    "logreg_cal": 0.9036988973085566,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6194521",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9752275516984087,
+    "logreg_cal": 0.9752275516984087,
+    "popularity": 125.0
+  },
+  {
+    "question_id": "sciq_03460",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9877864275887919,
+    "logreg_cal": 0.9877864275887919,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00900",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.02620679730293181,
+    "logreg_cal": 0.02620679730293181,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3182757",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.34664812646301874,
+    "logreg_cal": 0.34664812646301874,
+    "popularity": 3019.0
+  },
+  {
+    "question_id": "popqa_985056",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9653542293695568,
+    "logreg_cal": 0.9653542293695568,
+    "popularity": 131.0
+  },
+  {
+    "question_id": "popqa_267222",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.34931284208728525,
+    "logreg_cal": 0.34931284208728525,
+    "popularity": 208.0
+  },
+  {
+    "question_id": "popqa_5961804",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8804332260020046,
+    "logreg_cal": 0.8804332260020046,
+    "popularity": 208.0
+  },
+  {
+    "question_id": "triviaqa_dpql_1799",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9808829822000303,
+    "logreg_cal": 0.9808829822000303,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_3652",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.30094915788982224,
+    "logreg_cal": 0.30094915788982224,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_470258",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9702603270279816,
+    "logreg_cal": 0.9702603270279816,
+    "popularity": 705.0
+  },
+  {
+    "question_id": "sciq_01748",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.9476997496616472,
+    "logreg_cal": 0.9476997496616472,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4111488",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9294350474750694,
+    "logreg_cal": 0.9294350474750694,
+    "popularity": 935.0
+  },
+  {
+    "question_id": "triviaqa_qb_6653",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9958229200821189,
+    "logreg_cal": 0.9958229200821189,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2551212",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9290014818732212,
+    "logreg_cal": 0.9290014818732212,
+    "popularity": 349.0
+  },
+  {
+    "question_id": "popqa_1863511",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9762321037420928,
+    "logreg_cal": 0.9762321037420928,
+    "popularity": 5984.0
+  },
+  {
+    "question_id": "sciq_00970",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.4310631758163197,
+    "logreg_cal": 0.4310631758163197,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1974597",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.869990993056459,
+    "logreg_cal": 0.869990993056459,
+    "popularity": 422.0
+  },
+  {
+    "question_id": "sciq_04410",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.016972428438922868,
+    "logreg_cal": 0.016972428438922868,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03380",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.00692030382150826,
+    "logreg_cal": 0.00692030382150826,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04576",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7037975846054998,
+    "logreg_cal": 0.7037975846054998,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_510",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.3416553451622702,
+    "logreg_cal": 0.3416553451622702,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02272",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.1577973216830111,
+    "logreg_cal": 0.1577973216830111,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_5400",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6743618543231525,
+    "logreg_cal": 0.6743618543231525,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_9469",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9930932706670492,
+    "logreg_cal": 0.9930932706670492,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2115553",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7528874149534334,
+    "logreg_cal": 0.7528874149534334,
+    "popularity": 25646.0
+  },
+  {
+    "question_id": "triviaqa_dpql_3475",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.3014810452503712,
+    "logreg_cal": 0.3014810452503712,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_2695",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5796403601038739,
+    "logreg_cal": 0.5796403601038739,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2736130",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9503599164405991,
+    "logreg_cal": 0.9503599164405991,
+    "popularity": 1813.0
+  },
+  {
+    "question_id": "sciq_02772",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.0923426146093458,
+    "logreg_cal": 0.0923426146093458,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_4975",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.6569870155166531,
+    "logreg_cal": 0.6569870155166531,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6384885",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9305588717833136,
+    "logreg_cal": 0.9305588717833136,
+    "popularity": 62.0
+  },
+  {
+    "question_id": "triviaqa_qz_5252",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9503497999804577,
+    "logreg_cal": 0.9503497999804577,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_3026",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9034499940545994,
+    "logreg_cal": 0.9034499940545994,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_5410",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9944567920944158,
+    "logreg_cal": 0.9944567920944158,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5091341",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9888976215996075,
+    "logreg_cal": 0.9888976215996075,
+    "popularity": 107.0
+  },
+  {
+    "question_id": "popqa_401366",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9766124933657748,
+    "logreg_cal": 0.9766124933657748,
+    "popularity": 3026.0
+  },
+  {
+    "question_id": "triviaqa_qb_4879",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9841072814113518,
+    "logreg_cal": 0.9841072814113518,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_1340",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.5323669860339678,
+    "logreg_cal": 0.5323669860339678,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01380",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.08008449526405127,
+    "logreg_cal": 0.08008449526405127,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3550",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9986662204324813,
+    "logreg_cal": 0.9986662204324813,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_389972",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9237564847024297,
+    "logreg_cal": 0.9237564847024297,
+    "popularity": 2339.0
+  },
+  {
+    "question_id": "popqa_5130344",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8746505981566265,
+    "logreg_cal": 0.8746505981566265,
+    "popularity": 406.0
+  },
+  {
+    "question_id": "triviaqa_tc_2687",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5260521989206899,
+    "logreg_cal": 0.5260521989206899,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6395335",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.23903199725523683,
+    "logreg_cal": 0.23903199725523683,
+    "popularity": 11204.0
+  },
+  {
+    "question_id": "triviaqa_wh_289",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5300860243777588,
+    "logreg_cal": 0.5300860243777588,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2440016",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7367267296957044,
+    "logreg_cal": 0.7367267296957044,
+    "popularity": 185.0
+  },
+  {
+    "question_id": "popqa_1683235",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.4926790534002496,
+    "logreg_cal": 0.4926790534002496,
+    "popularity": 23837.0
+  },
+  {
+    "question_id": "triviaqa_qz_2713",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.002175860622010011,
+    "logreg_cal": 0.002175860622010011,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2672700",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7894105240532011,
+    "logreg_cal": 0.7894105240532011,
+    "popularity": 1226.0
+  },
+  {
+    "question_id": "sciq_04062",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9119838509564816,
+    "logreg_cal": 0.9119838509564816,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_1825",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.39266707252755917,
+    "logreg_cal": 0.39266707252755917,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_4763",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.05377232536581782,
+    "logreg_cal": 0.05377232536581782,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_2476",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7505616217225258,
+    "logreg_cal": 0.7505616217225258,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01880",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9517658059741603,
+    "logreg_cal": 0.9517658059741603,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4596443",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.36221164171591785,
+    "logreg_cal": 0.36221164171591785,
+    "popularity": 108.0
+  },
+  {
+    "question_id": "triviaqa_dpql_3578",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8261555820001146,
+    "logreg_cal": 0.8261555820001146,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_4482",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.515421637444928,
+    "logreg_cal": 0.515421637444928,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1137074",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8821595739531665,
+    "logreg_cal": 0.8821595739531665,
+    "popularity": 162.0
+  },
+  {
+    "question_id": "popqa_2554316",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9680172134728241,
+    "logreg_cal": 0.9680172134728241,
+    "popularity": 165.0
+  },
+  {
+    "question_id": "sciq_02976",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9612241018458484,
+    "logreg_cal": 0.9612241018458484,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04358",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8933218618589339,
+    "logreg_cal": 0.8933218618589339,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01156",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.044118935711031516,
+    "logreg_cal": 0.044118935711031516,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3586",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9919866404709284,
+    "logreg_cal": 0.9919866404709284,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03382",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.008541887408055959,
+    "logreg_cal": 0.008541887408055959,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2899499",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9255001055090607,
+    "logreg_cal": 0.9255001055090607,
+    "popularity": 2208.0
+  },
+  {
+    "question_id": "popqa_1046764",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9539183544168598,
+    "logreg_cal": 0.9539183544168598,
+    "popularity": 35.0
+  },
+  {
+    "question_id": "triviaqa_qz_6456",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.6014231465455769,
+    "logreg_cal": 0.6014231465455769,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00570",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9488150273545658,
+    "logreg_cal": 0.9488150273545658,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_106",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9963722075251727,
+    "logreg_cal": 0.9963722075251727,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3793",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9591580336701665,
+    "logreg_cal": 0.9591580336701665,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03836",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.941769231862704,
+    "logreg_cal": 0.941769231862704,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6545655",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5639958400038115,
+    "logreg_cal": 0.5639958400038115,
+    "popularity": 7412.0
+  },
+  {
+    "question_id": "popqa_768144",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9920000482757212,
+    "logreg_cal": 0.9920000482757212,
+    "popularity": 280.0
+  },
+  {
+    "question_id": "triviaqa_qb_9443",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9940561769926571,
+    "logreg_cal": 0.9940561769926571,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_1726",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.2356918408935783,
+    "logreg_cal": 0.2356918408935783,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5559137",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6708568420967994,
+    "logreg_cal": 0.6708568420967994,
+    "popularity": 132.0
+  },
+  {
+    "question_id": "sciq_03016",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9792573472337293,
+    "logreg_cal": 0.9792573472337293,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5481477",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.644699961468931,
+    "logreg_cal": 0.644699961468931,
+    "popularity": 633.0
+  },
+  {
+    "question_id": "sciq_04272",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.7492107453342832,
+    "logreg_cal": 0.7492107453342832,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_149790",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7105756853605332,
+    "logreg_cal": 0.7105756853605332,
+    "popularity": 272.0
+  },
+  {
+    "question_id": "triviaqa_dpql_6139",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.3174748138433393,
+    "logreg_cal": 0.3174748138433393,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_1695",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.4403071472687161,
+    "logreg_cal": 0.4403071472687161,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02700",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.7940153398880839,
+    "logreg_cal": 0.7940153398880839,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00338",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.14827624983049273,
+    "logreg_cal": 0.14827624983049273,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03252",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.4585504716572449,
+    "logreg_cal": 0.4585504716572449,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04060",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.6140641535282911,
+    "logreg_cal": 0.6140641535282911,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2546796",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8129147073667325,
+    "logreg_cal": 0.8129147073667325,
+    "popularity": 329.0
+  },
+  {
+    "question_id": "popqa_2892495",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9302980985626768,
+    "logreg_cal": 0.9302980985626768,
+    "popularity": 430.0
+  },
+  {
+    "question_id": "popqa_3077288",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9912218823511797,
+    "logreg_cal": 0.9912218823511797,
+    "popularity": 1589.0
+  },
+  {
+    "question_id": "popqa_3489407",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9502432699027828,
+    "logreg_cal": 0.9502432699027828,
+    "popularity": 72.0
+  },
+  {
+    "question_id": "popqa_4977218",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9708756186823825,
+    "logreg_cal": 0.9708756186823825,
+    "popularity": 16175.0
+  },
+  {
+    "question_id": "popqa_2065688",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.41735390629093083,
+    "logreg_cal": 0.41735390629093083,
+    "popularity": 193508.0
+  },
+  {
+    "question_id": "triviaqa_dpql_680",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8998128457432696,
+    "logreg_cal": 0.8998128457432696,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02488",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.4684834360119296,
+    "logreg_cal": 0.4684834360119296,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03598",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.698873873041768,
+    "logreg_cal": 0.698873873041768,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03120",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7957425727706138,
+    "logreg_cal": 0.7957425727706138,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_4760",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9708352677765083,
+    "logreg_cal": 0.9708352677765083,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00528",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.15926372202038708,
+    "logreg_cal": 0.15926372202038708,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5436280",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8227571424587806,
+    "logreg_cal": 0.8227571424587806,
+    "popularity": 313.0
+  },
+  {
+    "question_id": "triviaqa_qb_7163",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9563060755488869,
+    "logreg_cal": 0.9563060755488869,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_770",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9505624817626764,
+    "logreg_cal": 0.9505624817626764,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3574",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.4510762340812526,
+    "logreg_cal": 0.4510762340812526,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4219186",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5577287042108996,
+    "logreg_cal": 0.5577287042108996,
+    "popularity": 697.0
+  },
+  {
+    "question_id": "sciq_02510",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.02572391807517976,
+    "logreg_cal": 0.02572391807517976,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5981733",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8904960456761962,
+    "logreg_cal": 0.8904960456761962,
+    "popularity": 285.0
+  },
+  {
+    "question_id": "sciq_04014",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9238059549403886,
+    "logreg_cal": 0.9238059549403886,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03246",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8877787299071492,
+    "logreg_cal": 0.8877787299071492,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03704",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.543760597971875,
+    "logreg_cal": 0.543760597971875,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04656",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9939135241935463,
+    "logreg_cal": 0.9939135241935463,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2077641",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8488178177349689,
+    "logreg_cal": 0.8488178177349689,
+    "popularity": 8017.0
+  },
+  {
+    "question_id": "popqa_1158077",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.7732855067907686,
+    "logreg_cal": 0.7732855067907686,
+    "popularity": 39956.0
+  },
+  {
+    "question_id": "sciq_01836",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9550436670374353,
+    "logreg_cal": 0.9550436670374353,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01852",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.6788264187924046,
+    "logreg_cal": 0.6788264187924046,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_2881",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9808469003853278,
+    "logreg_cal": 0.9808469003853278,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00852",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.007964177150048303,
+    "logreg_cal": 0.007964177150048303,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_1323",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.933517793008169,
+    "logreg_cal": 0.933517793008169,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2161859",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.946021660683757,
+    "logreg_cal": 0.946021660683757,
+    "popularity": 31.0
+  },
+  {
+    "question_id": "popqa_1715386",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.3736032315176225,
+    "logreg_cal": 0.3736032315176225,
+    "popularity": 59.0
+  },
+  {
+    "question_id": "sciq_03828",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9251597774079775,
+    "logreg_cal": 0.9251597774079775,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_6432",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8889205591178633,
+    "logreg_cal": 0.8889205591178633,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_9727",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.20272898953203014,
+    "logreg_cal": 0.20272898953203014,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_5487",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.35642011705590143,
+    "logreg_cal": 0.35642011705590143,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02002",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.02420391889464674,
+    "logreg_cal": 0.02420391889464674,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5835166",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9938415820902288,
+    "logreg_cal": 0.9938415820902288,
+    "popularity": 144.0
+  },
+  {
+    "question_id": "popqa_2201087",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8505854161854388,
+    "logreg_cal": 0.8505854161854388,
+    "popularity": 112.0
+  },
+  {
+    "question_id": "sciq_02824",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5648543595020722,
+    "logreg_cal": 0.5648543595020722,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00942",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.057423972199251244,
+    "logreg_cal": 0.057423972199251244,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03208",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7955143346763446,
+    "logreg_cal": 0.7955143346763446,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01090",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.9942390062825103,
+    "logreg_cal": 0.9942390062825103,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qb_9244",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.5376649729400872,
+    "logreg_cal": 0.5376649729400872,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_1189",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.968348910934703,
+    "logreg_cal": 0.968348910934703,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_6081",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.3153133949612237,
+    "logreg_cal": 0.3153133949612237,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1595711",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8948151899677868,
+    "logreg_cal": 0.8948151899677868,
+    "popularity": 65507.0
+  },
+  {
+    "question_id": "triviaqa_tc_3120",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.010711439670050513,
+    "logreg_cal": 0.010711439670050513,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_702",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9804415954991653,
+    "logreg_cal": 0.9804415954991653,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_5255",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.4408237437027935,
+    "logreg_cal": 0.4408237437027935,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03364",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.6347888228020382,
+    "logreg_cal": 0.6347888228020382,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1644539",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.628505506058162,
+    "logreg_cal": 0.628505506058162,
+    "popularity": 174.0
+  },
+  {
+    "question_id": "popqa_4552648",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6588039569255142,
+    "logreg_cal": 0.6588039569255142,
+    "popularity": 157.0
+  },
+  {
+    "question_id": "popqa_353205",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8539740080219694,
+    "logreg_cal": 0.8539740080219694,
+    "popularity": 512.0
+  },
+  {
+    "question_id": "sciq_04114",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.0863115592659673,
+    "logreg_cal": 0.0863115592659673,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4613656",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.861977268541262,
+    "logreg_cal": 0.861977268541262,
+    "popularity": 1610.0
+  },
+  {
+    "question_id": "triviaqa_qz_188",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.7430486951591065,
+    "logreg_cal": 0.7430486951591065,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01508",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.859322982939184,
+    "logreg_cal": 0.859322982939184,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4329831",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6903881714061436,
+    "logreg_cal": 0.6903881714061436,
+    "popularity": 474.0
+  },
+  {
+    "question_id": "popqa_189398",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.32128129006786976,
+    "logreg_cal": 0.32128129006786976,
+    "popularity": 897.0
+  },
+  {
+    "question_id": "popqa_4973369",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.914242968375721,
+    "logreg_cal": 0.914242968375721,
+    "popularity": 1028.0
+  },
+  {
+    "question_id": "triviaqa_qb_6024",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.43615162107296507,
+    "logreg_cal": 0.43615162107296507,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_3976",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9674071249672554,
+    "logreg_cal": 0.9674071249672554,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_1797066",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9387956573149151,
+    "logreg_cal": 0.9387956573149151,
+    "popularity": 125.0
+  },
+  {
+    "question_id": "popqa_1660128",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8710542242025912,
+    "logreg_cal": 0.8710542242025912,
+    "popularity": 44653.0
+  },
+  {
+    "question_id": "popqa_5794873",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.5403351675705705,
+    "logreg_cal": 0.5403351675705705,
+    "popularity": 539.0
+  },
+  {
+    "question_id": "triviaqa_dpql_4700",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9907490078722315,
+    "logreg_cal": 0.9907490078722315,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02648",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.11152229277703547,
+    "logreg_cal": 0.11152229277703547,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02634",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9989243083045108,
+    "logreg_cal": 0.9989243083045108,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00250",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.050501314395888806,
+    "logreg_cal": 0.050501314395888806,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_dpql_5313",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.500220317060024,
+    "logreg_cal": 0.500220317060024,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01546",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9647166694064193,
+    "logreg_cal": 0.9647166694064193,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02792",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9653385335925507,
+    "logreg_cal": 0.9653385335925507,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02898",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.8537988534133488,
+    "logreg_cal": 0.8537988534133488,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01854",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9658743414128438,
+    "logreg_cal": 0.9658743414128438,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03984",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7815219377042492,
+    "logreg_cal": 0.7815219377042492,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04708",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.20979424474481323,
+    "logreg_cal": 0.20979424474481323,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5432259",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.763587101493948,
+    "logreg_cal": 0.763587101493948,
+    "popularity": 4354.0
+  },
+  {
+    "question_id": "sciq_04624",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.763766612176011,
+    "logreg_cal": 0.763766612176011,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01418",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.0012231171367675226,
+    "logreg_cal": 0.0012231171367675226,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03792",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.015413934336703081,
+    "logreg_cal": 0.015413934336703081,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3909798",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.927838809163199,
+    "logreg_cal": 0.927838809163199,
+    "popularity": 96.0
+  },
+  {
+    "question_id": "triviaqa_dpql_3013",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9741218576228566,
+    "logreg_cal": 0.9741218576228566,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_672700",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9909802425923943,
+    "logreg_cal": 0.9909802425923943,
+    "popularity": 52.0
+  },
+  {
+    "question_id": "popqa_625836",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.8481828268915478,
+    "logreg_cal": 0.8481828268915478,
+    "popularity": 1929.0
+  },
+  {
+    "question_id": "popqa_1501207",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9299492726415416,
+    "logreg_cal": 0.9299492726415416,
+    "popularity": 240.0
+  },
+  {
+    "question_id": "triviaqa_wh_1274",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.11551458543256549,
+    "logreg_cal": 0.11551458543256549,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00376",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9865643636651659,
+    "logreg_cal": 0.9865643636651659,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00692",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.041981296824132965,
+    "logreg_cal": 0.041981296824132965,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02820",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.290794858530603,
+    "logreg_cal": 0.290794858530603,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01214",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.8751999278599772,
+    "logreg_cal": 0.8751999278599772,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_303162",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6238487346491597,
+    "logreg_cal": 0.6238487346491597,
+    "popularity": 20940.0
+  },
+  {
+    "question_id": "triviaqa_qb_5747",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9702390315840751,
+    "logreg_cal": 0.9702390315840751,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_3028114",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9694931983871738,
+    "logreg_cal": 0.9694931983871738,
+    "popularity": 753.0
+  },
+  {
+    "question_id": "triviaqa_qb_606",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.05943280489424994,
+    "logreg_cal": 0.05943280489424994,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02376",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.8221091976035734,
+    "logreg_cal": 0.8221091976035734,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_5574760",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.3113030642857464,
+    "logreg_cal": 0.3113030642857464,
+    "popularity": 80.0
+  },
+  {
+    "question_id": "triviaqa_dpql_5558",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.15618240787847334,
+    "logreg_cal": 0.15618240787847334,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04622",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.13559032257746573,
+    "logreg_cal": 0.13559032257746573,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01146",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.0013400722582734687,
+    "logreg_cal": 0.0013400722582734687,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04718",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.029947272298998646,
+    "logreg_cal": 0.029947272298998646,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02178",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.4937420351876824,
+    "logreg_cal": 0.4937420351876824,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04254",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9513319397384509,
+    "logreg_cal": 0.9513319397384509,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01838",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.45587781757409823,
+    "logreg_cal": 0.45587781757409823,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02740",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.8250743963020244,
+    "logreg_cal": 0.8250743963020244,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00344",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.7651032294423784,
+    "logreg_cal": 0.7651032294423784,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00264",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.10586090573239905,
+    "logreg_cal": 0.10586090573239905,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00986",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.7745496535902735,
+    "logreg_cal": 0.7745496535902735,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6336825",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9577665398524552,
+    "logreg_cal": 0.9577665398524552,
+    "popularity": 201.0
+  },
+  {
+    "question_id": "popqa_2738040",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.94093686136098,
+    "logreg_cal": 0.94093686136098,
+    "popularity": 329.0
+  },
+  {
+    "question_id": "sciq_03890",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5127969858977088,
+    "logreg_cal": 0.5127969858977088,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_04584",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9135436382707504,
+    "logreg_cal": 0.9135436382707504,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_72539",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.9167743630160384,
+    "logreg_cal": 0.9167743630160384,
+    "popularity": 2668.0
+  },
+  {
+    "question_id": "sciq_01096",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.5090290452688281,
+    "logreg_cal": 0.5090290452688281,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_tc_2499",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.03704505131864717,
+    "logreg_cal": 0.03704505131864717,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03748",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.7913215724645243,
+    "logreg_cal": 0.7913215724645243,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_02534",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.8517697228318726,
+    "logreg_cal": 0.8517697228318726,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_03902",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.00016353882692754648,
+    "logreg_cal": 0.00016353882692754648,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_4070337",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9920583890661211,
+    "logreg_cal": 0.9920583890661211,
+    "popularity": 551.0
+  },
+  {
+    "question_id": "triviaqa_qb_3486",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9731102386785664,
+    "logreg_cal": 0.9731102386785664,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2346730",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.8639764402159781,
+    "logreg_cal": 0.8639764402159781,
+    "popularity": 221.0
+  },
+  {
+    "question_id": "sciq_00152",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.3315067010152975,
+    "logreg_cal": 0.3315067010152975,
+    "popularity": null
+  },
+  {
+    "question_id": "triviaqa_qz_2845",
+    "dataset": "triviaqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.24988095025685553,
+    "logreg_cal": 0.24988095025685553,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_6533309",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.955097861885144,
+    "logreg_cal": 0.955097861885144,
+    "popularity": 375.0
+  },
+  {
+    "question_id": "sciq_01436",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.15764940434732314,
+    "logreg_cal": 0.15764940434732314,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01488",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.001443361285945588,
+    "logreg_cal": 0.001443361285945588,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_584816",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.9932613612652545,
+    "logreg_cal": 0.9932613612652545,
+    "popularity": 353.0
+  },
+  {
+    "question_id": "sciq_03200",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.09693069165591946,
+    "logreg_cal": 0.09693069165591946,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_2820569",
+    "dataset": "popqa",
+    "is_wrong": 0,
+    "logreg_raw": 0.9433878525713174,
+    "logreg_cal": 0.9433878525713174,
+    "popularity": 62.0
+  },
+  {
+    "question_id": "popqa_4482534",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9374206559878463,
+    "logreg_cal": 0.9374206559878463,
+    "popularity": 143.0
+  },
+  {
+    "question_id": "sciq_01256",
+    "dataset": "sciq",
+    "is_wrong": 0,
+    "logreg_raw": 0.2625252715758024,
+    "logreg_cal": 0.2625252715758024,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_00194",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.9878876066103607,
+    "logreg_cal": 0.9878876066103607,
+    "popularity": null
+  },
+  {
+    "question_id": "sciq_01888",
+    "dataset": "sciq",
+    "is_wrong": 1,
+    "logreg_raw": 0.2959500882455204,
+    "logreg_cal": 0.2959500882455204,
+    "popularity": null
+  },
+  {
+    "question_id": "popqa_857817",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6079086517793376,
+    "logreg_cal": 0.6079086517793376,
+    "popularity": 1132.0
+  },
+  {
+    "question_id": "popqa_3073609",
+    "dataset": "popqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.6509874647504404,
+    "logreg_cal": 0.6509874647504404,
+    "popularity": 66.0
+  },
+  {
+    "question_id": "triviaqa_dpql_2259",
+    "dataset": "triviaqa",
+    "is_wrong": 1,
+    "logreg_raw": 0.9975067889293672,
+    "logreg_cal": 0.9975067889293672,
+    "popularity": null
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "banner": "ONE-SHOT TEST RUN",
+  "split": "test",
+  "model_key": "falcon3_3b",
+  "model_id": "tiiuae/Falcon3-3B-Instruct",
+  "git_hash": "cfb7cb0bc95ad797443c0b74f5f79ee3464da37b",
+  "protocol_hash": "8603f5181b73b50b9009c8931bfd1e83f0ca279dd358f16ee4ee8e222ee69dfe",
+  "test_ids_sha256": "96c263be8d7c152daf94067dcde5efe0290dae545dc09ea08b490e6f96babc90",
+  "loaded_frozen_stageA_probes": false,
+  "frozen_layer_idx": 12,
+  "frozen_feature_mode": "token_causal_mean",
+  "frozen_C": 0.01,
+  "frozen_primary_threshold": 0.903816,
+  "frozen_leadtime_threshold": 0.9851464488606365,
+  "test_tpr_at_frozen_dev_threshold": 0.4972,
+  "test_fpr_at_frozen_dev_threshold": 0.0904,
+  "audit_noise_rate_from_stageA": 0.0833,
+  "controls": {
+    "shuffled_label": {
+      "seed_aurocs": [
+        0.5528496158951052,
+        0.4626553513252625,
+        0.4783010899730523
+      ],
+      "mean_auroc": 0.4979,
+      "std_auroc": 0.0394,
+      "h5_limit": 0.6,
+      "flagged_h5": false
+    },
+    "random_direction": {
+      "seed_aurocs": [
+        0.5838193299280054,
+        0.6024715440614568,
+        0.5209246671761252
+      ],
+      "mean_auroc": 0.5691,
+      "std_auroc": 0.0349
+    },
+    "question_length_only": {
+      "auroc": 0.6642
+    }
+  },
+  "difficulty": {
+    "popqa": {
+      "n": 244,
+      "accuracy": 0.082,
+      "warning": "WARNING: popqa greedy accuracy 8.2% < 15% (too hard / sparse positives)."
+    },
+    "sciq": {
+      "n": 262,
+      "accuracy": 0.4275,
+      "warning": null
+    },
+    "triviaqa": {
+      "n": 211,
+      "accuracy": 0.2654,
+      "warning": null
+    }
+  },
+  "cost": {
+    "hidden_size": 3072,
+    "avg_tokens": 6.124128312412831,
+    "model_params_b": 3.0,
+    "se_k": 8,
+    "probe_flops_per_token": 6144.0,
+    "probe_flops_per_question": 37626.644351464434,
+    "probe_latency_ms_per_token": 0.012307,
+    "probe_latency_ms_per_question": 0.0754,
+    "se_flops_per_question": 1297000000000.0,
+    "se_extra_generations": 8,
+    "se_flops_ratio_vs_probe": 34470254.3,
+    "se_estimated_t4_sec_per_question": 1.2
+  },
+  "verbalized_parse_failure_rate": 0.0
+}
